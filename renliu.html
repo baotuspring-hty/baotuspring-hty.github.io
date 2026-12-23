@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最佳路线 · 趵突泉</title>
+<meta name="description" content="依据文化热力与三档人流密度设计的趵突泉景区错峰最佳观赏路线">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="sitebar">
+  <a class="brand" href="index.html"><b>趵突泉</b><small>天下第一泉</small></a>
+  <nav aria-label="主导航">
+    <a href="roam.html">景区漫游</a>
+    <a href="wenyue.html">千载文脉</a>
+    <a href="wenhua.html">热力一览</a>
+    <a href="renliu.html" aria-current="page">最佳路线</a>
+    <a href="shuoming.html">项目说明</a>
+  </nav>
+  <span class="tag">济南 · 泉城</span>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">肆 · 最佳路线</div>
+    <h1>先外围，后泉芯，避开人潮</h1>
+    <p class="lead">把「热力一览」中的文化浓度与三档人流密度叠在一起看，规律很清楚：主泉池文化最盛、人流也最密，而园林与词韵片区相对疏朗。以下三条路线据此设计，遵循「先游低密度外围片区、后抵主泉核心，减少折返」的原则，分别对应错峰深度、经典首访与亲子戏水三种需求。</p>
+    <div class="meta"><span><i></i>由两类热力推导</span><span><i></i>三条推荐路线</span><span><i></i>路线站点落点示意</span></div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group"><span>热力依据</span><a class="chip" href="wenhua.html#heat=flow">← 回看人流热力图</a></div>
+    <div class="filter-group"><span>文化维度</span><a class="chip" href="wenhua.html#heat=culture">查看文化热力图 →</a></div>
+  </div>
+
+  <div class="section-title"><h2>决策依据：三档时段 × 四大片区</h2><small>文化价值高 × 人流较低 = 更从容的观赏体验</small></div>
+  <div class="card" style="overflow-x:auto"><table class="source-table" id="flowMiniTable"></table></div>
+  <div class="note"><b>错峰建议</b>：节假日优先 7:00—9:00 或 16:00 后入园；主泉池 10:30—15:30 常触发单向循环与限流，建议先游外围片区、后抵核心泉池，并留意景区实时公告。人流等级为定性示意，非景区实时监测数据。</div>
+
+  <div class="section-title"><h2>选择一条路线</h2><small>点击路线标签，查看逐站说明与地图落点</small></div>
+  <div class="route-tabs" id="routeTabs"></div>
+  <div class="route-layout">
+    <section class="card route-card" id="routeCard"></section>
+    <section class="card route-card">
+      <h3>路线在地图上的落点</h3>
+      <p class="cap" id="routeMapCap"></p>
+      <div class="map-mode-bar">
+        <div class="switch" id="routeMapModeSwitch" role="group" aria-label="地图版本切换">
+          <button data-map="schematic" aria-pressed="true">简示意图</button>
+          <button data-map="real" aria-pressed="false">高清官方导览图</button>
+        </div>
+        <span class="cap" id="routeMapTip">手绘示意，仅表示相对方位与顺序</span>
+      </div>
+      <div id="routeMapSchematicWrap">
+        <svg id="routeMap" class="heat-svg" viewBox="0 0 840 560" role="img" aria-label="推荐路线站点示意"></svg>
+        <div class="note" style="margin-top:14px"><b>方位提示</b>：地图为手绘示意，虚线表示推荐游览顺序，圆点内数字与左侧顺序图一致，旁注为点位名称；不作精确导航依据，请以园内导览牌为准。</div>
+      </div>
+      <div id="routeMapRealWrap" hidden>
+        <div id="routeRealMap" class="real-map"></div>
+        <div class="note" style="margin-top:14px"><b>官方导览图标注</b>：以趵突泉景区官方平面图作底，按路线顺序叠加编号站点与连线；可滚轮或按钮放大查看，切换左侧路线标签即同步更新。实际通行请以园内导览牌与现场管控为准。</div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  人流等级为基于公开客流报道与点位吸引力的定性示意，非景区实时监测数据 · 路线为游览建议，请以现场管控为准<br>
+  <a href="roam.html">景区漫游</a> · <a href="wenyue.html">千载文脉</a> · <a href="wenhua.html">热力一览</a> · <a href="shuoming.html">项目说明与素材出处</a>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/realmap.js"></script>
+<script src="assets/js/renliu.js"></script>
+<script>
+(() => {
+  const sw = document.querySelector('#routeMapModeSwitch');
+  const sc = document.querySelector('#routeMapSchematicWrap'), rw = document.querySelector('#routeMapRealWrap');
+  const tip = document.querySelector('#routeMapTip');
+  let real = null;
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const isReal = b.dataset.map === 'real';
+    sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    sc.hidden = isReal; rw.hidden = !isReal;
+    if (isReal) {
+      if (!real) real = window.RealMap && RealMap.createRoute('routeRealMap');
+      if (real && window.RouteAPI) real.setRoute(window.RouteAPI.getRoute());
+    }
+    tip.textContent = isReal
+      ? '景区官方高清导览图 · 编号站点与路线随标签实时更新'
+      : '手绘示意，仅表示相对方位与顺序';
+  });
+})();
+</script>
+</body>
+</html>

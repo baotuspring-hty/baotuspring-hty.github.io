@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>热力一览 · 趵突泉</title>
+<meta name="description" content="以数据可视化呈现趵突泉四大片区的文化热力与三档时段人流热力">
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="sitebar">
+  <a class="brand" href="index.html"><b>趵突泉</b><small>天下第一泉</small></a>
+  <nav aria-label="主导航">
+    <a href="roam.html">景区漫游</a>
+    <a href="wenyue.html">千载文脉</a>
+    <a href="wenhua.html" aria-current="page">热力一览</a>
+    <a href="renliu.html">最佳路线</a>
+    <a href="shuoming.html">项目说明</a>
+  </nav>
+  <span class="tag">济南 · 泉城</span>
+</header>
+
+<main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">叁 · 热力一览</div>
+    <h1>文脉与人群，在同一张图上</h1>
+    <p class="lead">一侧是千年沉淀的文化浓度，一侧是当下游览的人流密度。切换「文化热力图」与「人流热力图」，可以看到主泉池几乎在两种维度上都占据峰值；而外围园林与词韵片区，往往藏着更从容的观赏空间。据此，下一部分给出三条最佳路线。</p>
+    <div class="meta"><span><i></i>两张热力图</span><span><i></i>4 个片区</span><span><i></i>通往「最佳路线」的依据</span></div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group"><span>热力类型</span><div class="switch" id="heatViewSwitch">
+      <button data-view="culture" aria-pressed="true">文化热力图</button>
+      <button data-view="flow" aria-pressed="false">人流热力图</button>
+    </div></div>
+    <div class="filter-group"><span>联动</span><a class="chip" href="renliu.html">查看据此设计的最佳路线 →</a></div>
+  </div>
+
+  <!-- 视图一：文化热力 -->
+  <div id="viewCulture">
+    <div class="filter-bar">
+      <div class="filter-group"><span>观察维度</span><div class="switch" id="modeSwitch">
+        <button data-mode="all" aria-pressed="true">综合热力</button>
+        <button data-mode="literati" aria-pressed="false">文人墨客</button>
+        <button data-mode="imperial" aria-pressed="false">历代帝王</button>
+      </div></div>
+      <div class="filter-group"><span>统计基数</span><small style="color:var(--muted);font-size:12px">本页收录的 <b id="docN">0</b> 条文献与诗词</small></div>
+    </div>
+
+    <div class="mini-stats" id="miniStats"></div>
+
+    <div class="heat-grid">
+      <section class="card heat-card">
+        <h3>片区文化热力图</h3>
+        <p class="cap" id="mapCap"></p>
+        <svg id="heatMap" class="heat-svg" viewBox="0 0 840 560" role="img" aria-label="趵突泉四大片区文化热力分布"></svg>
+        <div class="scale"><span>疏</span><div class="ramp"><i style="background:#e7f0ee"></i><i style="background:#c5e2df"></i><i style="background:#8fc5c9"></i><i style="background:#e0a4a3"></i><i style="background:#c2455a"></i><i style="background:#8f2438"></i></div><span>密</span></div>
+        <p class="cap" style="margin-top:10px">同一色块按当前维度实时重算；数字为本页收录条数，非历代全量统计。</p>
+      </section>
+
+      <section class="card heat-card">
+        <h3>分类对比</h3>
+        <p class="cap">文人题咏、帝王题咏与史籍记载的片区分布</p>
+        <div class="bars" id="bars"></div>
+        <div style="margin-top:26px;border-top:1px solid var(--line);padding-top:16px">
+          <h3 style="font-size:16px">代表名人</h3>
+          <p class="cap">与本片区直接相关的可考人物</p>
+          <div id="people"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="section-title"><h2>片区热力明细</h2><small>点击片区可跳转漫游页查看景点</small></div>
+    <div class="card" style="overflow-x:auto"><table class="source-table" id="matrix"></table></div>
+
+    <div class="note"><b>口径说明</b>：据《趵突泉诗文全集》（2024），历代趵突泉古代诗 1515 首、文四十余篇；《济南泉水志》（2013）收录历代诗文五百余首（篇）。本页仅收录其中经搜韵与公开文献核对的 <b id="docN2">0</b> 条代表性条目，热力指数为「本页样本内的相对密度」，用于呈现空间倾向，不代表历代全部题咏数量，也不作学术计量结论。</div>
+  </div>
+
+  <!-- 视图二：人流热力 -->
+  <div id="viewFlow" hidden>
+    <div class="filter-bar">
+      <div class="filter-group"><span>时段</span><div class="switch" id="timeSwitch"></div></div>
+      <div class="filter-group"><span>说明</span><small style="color:var(--muted);font-size:12px">1 低 · 2 较低 · 3 中等 · 4 较高 · 5 拥挤</small></div>
+    </div>
+    <p class="note" id="timeNote" style="margin-top:0;margin-bottom:20px"></p>
+
+    <div class="heat-grid">
+      <section class="card heat-card">
+        <h3>片区人流密度热力图</h3>
+        <p class="cap">颜色越暖，代表该时段游客停留密度越高</p>
+        <svg id="flowMap" class="heat-svg" viewBox="0 0 840 560" role="img" aria-label="趵突泉景区人流密度热力分布"></svg>
+        <div class="scale"><span>疏</span><div class="ramp"><i style="background:#e7f0ee"></i><i style="background:#c5e2df"></i><i style="background:#f0dfb8"></i><i style="background:#e5b48f"></i><i style="background:#d9776b"></i><i style="background:#a82e3e"></i></div><span>密</span></div>
+      </section>
+
+      <section class="card heat-card">
+        <h3>密度分级与峰值提示</h3>
+        <p class="cap">片区相对密度估计，非实时监测</p>
+        <div class="bars" id="flowBars"></div>
+        <div style="margin-top:22px;border-top:1px solid var(--line);padding-top:16px">
+          <h3 style="font-size:16px">公开客流依据</h3>
+          <ul id="basisList" style="padding-left:20px;font-size:12px;color:var(--ink2);line-height:1.9"></ul>
+        </div>
+      </section>
+    </div>
+    <div class="note"><b>数据边界</b>：景区未公开分片区逐时客流数据，此处等级为基于公开客流报道与点位吸引力的定性示意，不是实时监测，出行请以景区现场公告为准。</div>
+  </div>
+</main>
+
+<footer class="foot">
+  文化热力基于本页「千载文脉」收录数据实时计算 · 诗词据搜韵检索 · 人流等级为定性示意，非实时监测 · 仅供非商业学习研究<br>
+  <a href="roam.html">景区漫游</a> · <a href="wenyue.html">千载文脉</a> · <a href="renliu.html">最佳路线</a> · <a href="shuoming.html">项目说明与素材出处</a>
+</footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/wenhua.js"></script>
+<script src="assets/js/renliu.js"></script>
+<script>
+(() => {
+  const sw = document.querySelector('#heatViewSwitch');
+  const views = { culture: document.querySelector('#viewCulture'), flow: document.querySelector('#viewFlow') };
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const k = b.dataset.view;
+    sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    Object.entries(views).forEach(([key, node]) => node.hidden = key !== k);
+    try { history.replaceState(null, '', '#heat=' + k); } catch (_) {};
+  });
+  if (location.hash === '#heat=flow') sw.querySelector('[data-view="flow"]').click();
+})();
+</script>
+</body>
+</html>

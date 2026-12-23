@@ -1,0 +1,2215 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>趵突泉 · 天下第一泉</title>
+<meta name="description" content="济南趵突泉景区专题：四大片区漫游、千载文脉、文化与人流热力、最佳路线与项目说明">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+:root{
+  --paper:#f6f4ee; --paper2:#fbfaf6; --ink:#25404a; --ink2:#4b6369; --muted:#72868b;
+  --red:#c2455a; --red-dark:#9a2f45; --pink:#ebcfc6; --blue:#a3cdd2; --blue-dark:#4d8f9b;
+  --green:#c3d9b3; --green-dark:#6d8f60; --ochre:#b88655; --line:#d9e1de;
+  --shadow:0 10px 34px rgba(37,64,74,.07); --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+img{display:block;max-width:100%}
+
+/* 顶部导航 */
+.sitebar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:28px;padding:0 max(24px,calc((100vw - 1280px)/2));height:64px;
+  background:rgba(246,244,238,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:baseline;gap:10px;white-space:nowrap}
+.brand b{font-family:"Songti SC","SimSun","Noto Serif CJK SC",serif;font-size:21px;font-weight:600;letter-spacing:.12em;color:var(--red-dark)}
+.brand small{font-size:11px;letter-spacing:.16em;color:var(--muted)}
+.sitebar nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.sitebar nav a{position:relative;padding:8px 14px;border-radius:8px;font-size:14px;color:var(--ink2);transition:background .2s,color .2s}
+.sitebar nav a:hover{background:#e9efec;color:var(--ink)}
+.sitebar nav a[aria-current="page"]{color:var(--red-dark);background:#f7e6e3;font-weight:600}
+.sitebar .tag{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;white-space:nowrap}
+
+/* 页面头 */
+.wrap{max-width:1280px;margin:0 auto;padding:0 24px 80px}
+.page-head{padding:54px 0 34px;position:relative}
+.page-head .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;color:var(--red);margin-bottom:12px}
+.page-head .eyebrow::before{content:"";width:26px;height:1px;background:var(--red)}
+.page-head h1{font-family:"Songti SC","SimSun","Noto Serif CJK SC",serif;font-size:clamp(30px,4vw,46px);font-weight:600;letter-spacing:.08em;line-height:1.25}
+.page-head .lead{max-width:760px;margin-top:14px;color:var(--ink2);font-size:15px}
+.page-head .meta{margin-top:16px;display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.page-head .meta span{display:inline-flex;align-items:center;gap:6px}
+.page-head .meta i{width:7px;height:7px;border-radius:50%;background:var(--blue-dark);display:inline-block}
+
+/* 通用组件 */
+.section-title{display:flex;align-items:baseline;gap:14px;margin:38px 0 18px}
+.section-title h2{font-family:"Songti SC","SimSun",serif;font-size:22px;font-weight:600;letter-spacing:.06em}
+.section-title small{font-size:12px;color:var(--muted)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--paper2);border-radius:999px;padding:7px 16px;font-size:13px;color:var(--ink2);transition:all .2s}
+.chip:hover{border-color:var(--blue-dark);color:var(--ink)}
+.chip[aria-pressed="true"],.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px;vertical-align:1px;background:var(--c,var(--red))}
+.card{background:var(--paper2);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.note{font-size:12px;color:var(--muted);background:#edf3f1;border-left:3px solid var(--blue-dark);padding:10px 14px;border-radius:0 8px 8px 0;margin-top:14px}
+.pill{display:inline-block;font-size:11px;padding:2px 9px;border-radius:999px;background:#f2e5e2;color:var(--red-dark);letter-spacing:.04em}
+.pill.blue{background:#e2f0f2;color:#2f6b78}
+.pill.green{background:#e7f0e1;color:#4c7040}
+.pill.ochre{background:#f4e9dc;color:#8a5f33}
+
+/* 弹窗 */
+dialog{border:none;border-radius:18px;padding:0;background:var(--paper2);color:var(--ink);box-shadow:0 24px 80px rgba(20,40,48,.26);max-width:min(940px,94vw);max-height:90vh}
+dialog::backdrop{background:rgba(26,44,50,.48);backdrop-filter:blur(3px)}
+.dlg-close{position:absolute;top:14px;right:14px;z-index:2;width:34px;height:34px;border:none;border-radius:50%;background:rgba(255,255,255,.9);font-size:22px;line-height:1;color:var(--ink)}
+.dlg-grid{display:grid;grid-template-columns:1.1fr 1fr;min-height:420px}
+.dlg-grid>img{width:100%;height:100%;max-height:76vh;object-fit:contain;background:#eef4f1;padding:10px}
+.dlg-body{padding:36px 34px;overflow:auto;max-height:80vh}
+.dlg-body .zone{font-size:12px;letter-spacing:.14em;color:var(--red);margin-bottom:8px}
+.dlg-body h2{font-family:"Songti SC","SimSun",serif;font-size:28px;font-weight:600;letter-spacing:.06em;margin-bottom:10px}
+.dlg-body p{font-size:14px;color:var(--ink2);margin-top:12px}
+.dlg-body .extra{margin-top:20px;padding-top:16px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted)}
+
+/* 页脚 */
+.foot{border-top:1px solid var(--line);padding:26px 24px 40px;margin-top:40px;text-align:center;font-size:12px;color:var(--muted);line-height:2}
+.foot a{text-decoration:underline;text-underline-offset:3px}
+
+/* 首页/漫游布局 */
+.roam-layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.85fr);gap:24px;align-items:start}
+.map-card{position:relative;overflow:hidden;padding:14px;background:var(--paper2)}
+.map-card svg{width:100%;height:auto;display:block;border-radius:10px;background:#eef4f1}
+.map-zone{stroke:var(--ink);stroke-width:1.2;stroke-opacity:.35;transition:fill-opacity .2s,stroke-opacity .2s;cursor:pointer}
+.zone-label{font-family:"Songti SC","SimSun",serif;font-size:15px;fill:var(--ink);font-weight:600;pointer-events:none;text-anchor:middle;transition:fill .2s}
+.map-zone.active .zone-label{fill:var(--red)}
+.zone-sub{font-size:10px;fill:var(--muted);pointer-events:none;text-anchor:middle}
+.route-line{fill:none;stroke:var(--red);stroke-width:2.4;stroke-dasharray:6 5;stroke-linecap:round;opacity:.85;pointer-events:none}
+.pin-hit{cursor:pointer}
+.pin-circle{transition:fill-opacity .18s}
+.pin-label{font-size:11px;fill:var(--ink);pointer-events:none;font-weight:500;transition:fill .2s}
+.pin-hit.active .pin-label{fill:var(--red)}
+.map-legend{display:flex;gap:16px;flex-wrap:wrap;padding:10px 6px 2px;font-size:12px;color:var(--muted)}
+.map-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:0}
+.map-mode-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.map-mode-bar .cap{font-size:12px;color:var(--muted)}
+.real-map,.guide-map{width:100%;border-radius:10px;overflow:hidden;background:#e9e3d5;position:relative}
+.real-map-error{display:flex;align-items:center;justify-content:center;height:100%;padding:24px;text-align:center;font-size:13px;color:var(--ink2);background:#eef4f1}
+.guide-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 12px;background:var(--paper2);border-bottom:1px solid var(--line);font-size:12px;color:var(--muted)}
+.guide-head b{font-size:13px;color:var(--ink);font-weight:600}
+.guide-viewport{position:relative;width:100%;overflow:hidden;touch-action:none;cursor:grab;background:#e9e3d5}
+.guide-viewport.dragging{cursor:grabbing}
+.guide-stage{position:relative;width:100%;transform-origin:center center;will-change:transform}
+.guide-stage img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.guide-lines{position:absolute;inset:0;width:100%;height:100%;background:none;border-radius:0;pointer-events:none}
+.map-card .guide-lines{background:none;border-radius:0}
+.guide-pins{position:absolute;inset:0;pointer-events:none}
+.g-pin{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;z-index:2}
+.g-dot{width:22px;height:22px;border-radius:50%;border:2.5px solid #fff;background:var(--c,var(--red));box-shadow:0 1px 5px rgba(0,0,0,.32);display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700;line-height:1;padding:0;cursor:pointer;transition:transform .15s}
+.g-pin.active .g-dot,.g-pin:hover .g-dot{transform:scale(1.25)}
+.g-pin.active .g-dot{box-shadow:0 0 0 4px rgba(194,69,90,.26),0 1px 5px rgba(0,0,0,.32)}
+.g-label{position:absolute;white-space:nowrap;font-size:11px;font-weight:600;line-height:1.35;color:#6b1d2f;background:rgba(255,255,255,.92);padding:1px 5px;border-radius:4px;border:1px solid rgba(154,47,69,.22);pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.g-label.dir-top{bottom:26px;left:50%;transform:translateX(-50%)}
+.g-label.dir-bottom{top:26px;left:50%;transform:translateX(-50%)}
+.g-label.dir-left{right:26px;top:50%;transform:translateY(-50%)}
+.g-label.dir-right{left:26px;top:50%;transform:translateY(-50%)}
+.g-gate{position:absolute;font-size:11px;font-weight:700;color:#fff;background:rgba(154,47,69,.9);padding:1px 6px;border-radius:4px;white-space:nowrap;pointer-events:none;z-index:1;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.g-gate.dir-top{transform:translate(-50%,-160%)}
+.g-gate.dir-bottom{transform:translate(-50%,60%)}
+.g-gate.dir-right{transform:translate(25%,-50%)}
+.g-tools{position:absolute;right:12px;top:56px;display:flex;flex-direction:column;gap:5px;z-index:5}
+.g-tools button{width:31px;height:31px;border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.94);color:var(--ink);font-size:16px;line-height:1;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.g-tools button:hover{background:#fff;border-color:var(--red)}
+.g-tools button.reset{font-size:10px}
+.zone-panel{padding:22px}
+.zone-panel h3{font-family:"Songti SC","SimSun",serif;font-size:20px;font-weight:600;display:flex;align-items:center;gap:10px}
+.zone-panel h3 em{font-style:normal;font-size:12px;color:var(--red);letter-spacing:.12em}
+.zone-panel .sub{font-size:13px;color:var(--red);margin:2px 0 10px}
+.zone-panel .desc{font-size:13px;color:var(--ink2)}
+.site-list{list-style:none;padding:0;margin-top:18px;display:flex;flex-direction:column;gap:8px}
+.site-list button{width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;text-align:left;transition:all .18s}
+.site-list button:hover{border-color:var(--red);transform:translateX(3px)}
+.site-list img{width:64px;height:50px;object-fit:contain;background:#eef4f1;border-radius:6px;flex:none;padding:2px}
+.site-list b{display:block;font-size:14px;font-weight:600}
+.site-list small{display:block;font-size:11px;color:var(--muted);margin-top:1px}
+.hero-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0 6px}
+.hero-zone{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:12px;background:var(--paper2);border:1px solid var(--line);text-align:left;transition:all .2s}
+.hero-zone:hover,.hero-zone.active{border-color:var(--c);box-shadow:var(--shadow);transform:translateY(-2px)}
+.hero-zone em{font-style:normal;font-family:"Songti SC",serif;font-size:22px;color:var(--c)}
+.hero-zone b{display:block;font-size:15px}
+.hero-zone small{display:block;font-size:11px;color:var(--muted)}
+
+/* 文脉时间轴 */
+.filter-bar{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:26px}
+.filter-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filter-group>span{font-size:12px;color:var(--muted);margin-right:4px}
+.era-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:28px}
+.era-nav button{border:1px solid var(--line);background:var(--paper2);border-radius:8px;padding:6px 13px;font-size:13px}
+.era-nav button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.era-block{margin-bottom:40px}
+.era-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.era-head b{font-family:"Songti SC","SimSun",serif;font-size:26px;font-weight:600;letter-spacing:.08em;white-space:nowrap}
+.era-head .bar{height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+.era-head small{font-size:12px;color:var(--muted);white-space:nowrap}
+.era-more{font-size:12px;color:var(--blue-dark);white-space:nowrap;text-decoration:underline;text-decoration-color:rgba(77,143,155,.4);text-underline-offset:3px}
+.era-more:hover{color:var(--red-dark)}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:16px}
+.doc{padding:20px 22px;display:flex;flex-direction:column;gap:8px}
+.doc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.doc-top .who{font-size:12px;color:var(--red-dark);font-weight:600}
+.doc h3{font-family:"Songti SC","SimSun",serif;font-size:17px;font-weight:600;letter-spacing:.03em}
+.doc .verse{white-space:pre-line;font-size:14px;line-height:2;color:var(--ink);font-family:"Songti SC","SimSun",serif;letter-spacing:.03em;
+  background:#f3f6f4;border-radius:8px;padding:12px 14px;border-left:2px solid var(--blue-dark)}
+.doc .prose{font-size:13px;color:var(--ink2);line-height:1.9}
+.doc .src{font-size:11px;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.doc .src a{color:var(--blue-dark);text-decoration:underline;text-underline-offset:3px}
+
+/* 热力图 */
+.heat-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,.8fr);gap:24px;align-items:start}
+.heat-card{padding:20px}
+.heat-card h3{font-family:"Songti SC","SimSun",serif;font-size:18px;margin-bottom:4px}
+.heat-card .cap{font-size:12px;color:var(--muted);margin-bottom:14px}
+.heat-svg{width:100%;height:auto;display:block;border-radius:10px;background:#eef4f1}
+.scale{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);margin-top:12px}
+.scale .ramp{display:flex;height:9px;border-radius:99px;overflow:hidden;flex:1}
+.scale .ramp i{flex:1}
+.bars{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.bar-row .row-top{display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px}
+.bar-row .row-top b{font-weight:600}
+.bar-row .row-top span{color:var(--muted);font-size:12px}
+.bar-track{height:12px;background:#e8eeeb;border-radius:99px;overflow:hidden}
+.bar-fill{height:100%;border-radius:99px;transition:width .45s ease}
+.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.stat{padding:16px;text-align:center}
+.stat b{display:block;font-family:"Songti SC",serif;font-size:28px;color:var(--red-dark);line-height:1.3}
+.stat small{font-size:12px;color:var(--muted)}
+.people-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.people-list span{font-size:12px;padding:4px 10px;border-radius:6px;background:#eef3f1;color:var(--ink2)}
+.switch{display:inline-flex;background:#e9efec;border-radius:999px;padding:4px;gap:4px}
+.switch button{border:none;background:transparent;padding:6px 16px;border-radius:999px;font-size:13px;color:var(--ink2)}
+.switch button[aria-pressed="true"]{background:var(--ink);color:#fff}
+
+/* 最佳路线 */
+.route-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,.95fr);gap:24px;align-items:start}
+.timeline{list-style:none;padding:0;margin:14px 0 0;position:relative;counter-reset:step}
+.timeline::before{content:"";position:absolute;left:13px;top:16px;bottom:14px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 16px 46px;counter-increment:step}
+.timeline li::before{content:counter(step);position:absolute;left:1px;top:3px;width:26px;height:26px;border-radius:50%;background:var(--paper2);border:2px solid var(--c,var(--red));z-index:1;line-height:22px;text-align:center;font-size:12px;font-weight:700;color:var(--c,var(--red))}
+.timeline li b{display:block;font-size:14px}
+.timeline li small{display:block;font-size:12px;color:var(--muted)}
+.timeline li em{font-style:normal;position:absolute;left:-2px;top:3px;font-size:10px;color:var(--muted)}
+.route-card{padding:24px}
+.route-card h3{font-family:"Songti SC",serif;font-size:22px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.route-card .sub{font-size:13px;color:var(--red-dark);margin:4px 0 0}
+.route-card .logic{margin-top:14px;font-size:13px;color:var(--ink2);background:#f2f6f4;padding:12px 14px;border-radius:8px}
+.route-card .meta{margin-top:14px}
+.route-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 16px}
+.flow-badge{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;color:var(--ink);font-weight:600;white-space:nowrap}
+[hidden]{display:none!important}
+
+/* 说明页 */
+.prose-page{max-width:900px}
+.prose-page section{margin-bottom:34px}
+.prose-page h2{font-family:"Songti SC","SimSun",serif;font-size:22px;font-weight:600;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.prose-page h3{font-size:15px;font-weight:600;margin:18px 0 6px}
+.prose-page p{font-size:14px;color:var(--ink2);margin-bottom:10px}
+.prose-page ul,.prose-page ol{padding-left:22px;font-size:14px;color:var(--ink2)}
+.prose-page li{margin:6px 0}
+.prose-page a{color:var(--blue-dark);text-decoration:underline;text-underline-offset:3px}
+.source-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:12px}
+.source-table th,.source-table td{border:1px solid var(--line);padding:9px 12px;text-align:left}
+.source-table th{background:#edf3f1;font-weight:600}
+.swatches{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+.swatch{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ink2)}
+.swatch i{width:26px;height:26px;border-radius:50%;border:1px solid rgba(0,0,0,.06)}
+
+/* 文脉「更多」检索 */
+.more-box{margin-top:12px;margin-bottom:24px;padding:24px 26px;background:linear-gradient(135deg,#f2f6f4,#fbfaf6)}
+.more-box-head h2{font-family:"Songti SC","SimSun",serif;font-size:21px;font-weight:600;margin-bottom:8px}
+.more-box-head p{font-size:13px;color:var(--ink2);line-height:1.9;max-width:920px}
+.more-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.more-link{display:inline-flex;align-items:center;gap:6px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper2);font-size:13px;color:var(--ink2);transition:background .2s,border-color .2s,color .2s}
+.more-link:hover{background:#e9f2f0;border-color:var(--blue-dark);color:var(--blue-dark)}
+.more-link.primary{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}
+.more-link.primary:hover{background:var(--red-dark);border-color:var(--red-dark);color:#fff}
+
+@media(max-width:960px){
+  .roam-layout,.heat-grid,.route-layout{grid-template-columns:1fr}
+  .hero-strip{grid-template-columns:repeat(2,1fr)}
+  .dlg-grid{grid-template-columns:1fr}
+  .dlg-grid>img{height:260px;max-height:none;padding:6px}
+  .guide-head span{display:none}
+  .g-label{font-size:10px;padding:1px 3px}
+  .g-dot{width:18px;height:18px;font-size:10px}
+  .g-tools{top:46px;right:8px}
+  .g-tools button{width:27px;height:27px;font-size:14px}
+  .sitebar{height:auto;min-height:60px;flex-wrap:wrap;gap:8px;padding:10px 16px}
+  .sitebar nav{margin-left:0}
+  .sitebar .tag{display:none}
+}
+@media(max-width:600px){
+  .doc-grid{grid-template-columns:1fr}
+  .mini-stats{grid-template-columns:1fr}
+  .sitebar nav a{padding:6px 10px;font-size:13px}
+  .page-head{padding:36px 0 24px}
+  .wrap{padding:0 14px 60px}
+}
+
+
+/* ===== 封面导入与合一界面 ===== */
+.cover{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#122e36;color:#f6f4ee}
+.cover-bg{position:absolute;inset:0;background:url('assets/img/cover-painting.jpg') center/cover no-repeat;transform:scale(1.015)}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,44,52,.62) 0%,rgba(16,44,52,.16) 30%,rgba(16,44,52,.02) 56%,rgba(12,34,40,.84) 100%)}
+.cover-inner{position:relative;z-index:2;width:min(1100px,92vw);min-height:100vh;padding:34px 0 22px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.cover-kicker{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.34em;color:#e5efe9;padding:7px 18px;border:1px solid rgba(230,242,236,.45);border-radius:999px;background:rgba(16,44,52,.34);backdrop-filter:blur(4px)}
+.cover-kicker::before,.cover-kicker::after{content:"";width:22px;height:1px;background:rgba(230,242,236,.55)}
+.cover-title{margin:18px 0 4px;font-family:"Songti SC","STSong","SimSun",serif;font-size:clamp(52px,7.6vw,92px);font-weight:700;letter-spacing:.16em;line-height:1.08;color:#fffdf6;text-shadow:0 6px 30px rgba(8,28,34,.5)}
+.cover-sub{display:flex;align-items:center;gap:16px;font-family:"Songti SC","STSong","SimSun",serif;font-size:clamp(15px,1.9vw,20px);letter-spacing:.42em;color:#f3e4d6}
+.cover-sub .seal{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid rgba(194,69,90,.9);background:#c2455a;color:#fff;font-size:12px;letter-spacing:0;border-radius:3px;transform:rotate(-6deg);box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.cover-lead{max-width:780px;margin:20px auto 0;font-size:14px;line-height:1.9;color:#f3f7f3;text-shadow:0 2px 12px rgba(8,28,34,.75)}
+.cover-lead b{color:#fff;font-weight:600}
+.cover-enter{margin-top:20px;display:inline-flex;align-items:center;gap:14px;padding:12px 34px;border:1px solid rgba(255,253,246,.75);border-radius:999px;background:rgba(246,244,238,.94);color:#1d3e47;font-size:14px;font-weight:600;letter-spacing:.18em;cursor:pointer;box-shadow:0 10px 34px rgba(6,24,30,.35);transition:transform .2s,background .2s}
+.cover-enter:hover{transform:translateY(-2px);background:#fff}
+.cover-enter small{font-size:17px;line-height:1}
+.cover-nav{width:100%;margin-top:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.cover-nav button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:10px 13px;border:1px solid rgba(238,244,240,.32);border-radius:9px;background:rgba(16,44,52,.62);backdrop-filter:blur(8px);color:#f6f4ee;text-align:left;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
+.cover-nav button:hover{background:rgba(246,244,238,.92);color:#1d3e47;border-color:rgba(246,244,238,.9);transform:translateY(-2px)}
+.cover-nav button i{font-style:normal;font-size:11px;opacity:.78;letter-spacing:.1em}
+.cover-nav button strong{font-size:14px;font-weight:600;letter-spacing:.06em}
+.cover-nav button span{font-size:10px;opacity:.72;line-height:1.4}
+.cover-foot{margin-top:14px;font-size:11px;letter-spacing:.14em;color:rgba(238,244,240,.76);text-shadow:0 1px 8px rgba(8,28,34,.8)}
+.merged-bar .brand{cursor:pointer}
+@media(max-height:760px){
+  .cover-title{font-size:clamp(46px,6vw,72px);margin-top:10px}
+  .cover-lead{margin-top:12px}
+  .cover-enter{margin-top:14px}
+}
+@media(max-width:860px){
+  .cover-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cover-nav button:last-child{grid-column:span 2}
+}
+@media(max-width:600px){
+  .cover-inner{padding:24px 0 16px}
+  .cover-title{font-size:48px;letter-spacing:.1em}
+  .cover-lead{font-size:12px;line-height:1.8;margin-top:14px}
+  .cover-nav{gap:7px;margin-top:auto}
+  .cover-nav button{padding:8px 10px}
+  .cover-nav button span{display:none}
+  .cover-enter{padding:11px 26px;margin-top:16px}
+}
+
+</style>
+<script>
+/* 趵突泉景区数据：片区、地点、文献、热力与路线
+   文献与诗词来源：天下第一泉风景区官网、济南文旅、搜韵(sou-yun.cn)、《水经注》《齐州二堂记》《齐乘》等 */
+window.DATA = (() => {
+  const ZONES = [
+    { id:'core', no:'壹', name:'泺源泉芯', en:'The Spring Heart', color:'#c2455a',
+      lead:'三窟鼎立，水涌若轮',
+      desc:'以趵突泉主泉池为中心，观澜亭、泺源堂、娥英祠与双御碑环池而立。这里是全园的地理与精神核心，也是历代帝王题咏最密集之处。',
+      path:'M 180 190 L 520 190 L 520 360 L 180 360 Z' },
+    { id:'ciyun', no:'贰', name:'漱玉词韵', en:'Poetry of Ci', color:'#4d8f9b',
+      lead:'漱玉流韵，一代词人',
+      desc:'漱玉泉畔的李清照纪念堂与易安旧居，与柳絮泉、金线泉、马跑泉诸名泉相连。泉水清浅，词意婉约，是全园文气最盛的片区。',
+      path:'M 520 190 L 780 190 L 780 360 L 520 360 Z' },
+    { id:'garden', no:'叁', name:'竹园艺苑', en:'Gardens & Arts', color:'#6d8f60',
+      lead:'庭院深深，书画传家',
+      desc:'万竹园、沧园、白雪楼与尚志堂散布于西南与东南隅。园中园叠院套廊，融北方四合院与江南造园之妙，今为李苦禅、王雪涛纪念馆所在。',
+      path:'M 60 190 L 180 190 L 180 360 L 520 360 L 780 360 L 780 500 L 60 500 Z' },
+    { id:'shuijie', no:'肆', name:'泺苑水街', en:'Water Lane & Memory', color:'#b88655',
+      lead:'清泉石上，老济南巷',
+      desc:'北部泺苑以青石板、小桥与曲水复现老济南「前街后河」风貌，龟石与「五三」纪念园亦在此区，兼得烟火闲趣与庄重记忆。',
+      path:'M 60 90 L 780 90 L 780 190 L 60 190 Z' }
+  ];
+
+  /* 地图坐标为示意 SVG 画布 840 × 560，仅表现相对方位与游览关系 */
+  const SITES = [
+    // 壹 · 泺源泉芯
+    { id:'baotu-quan', zone:'core', name:'趵突泉', tag:'天下第一泉', x:360, y:265, img:'baotu-quan.jpg',
+      desc:'古泺水之源，三窟鼎立，水涌若轮，恒温约 18℃。最大涌量可达 16.2 万立方米/日，为济南七十二名泉之冠。「趵突腾空」自明清即列济南八景之首。北魏郦道元《水经注》记为「泉源上奋，水涌若轮」，北宋曾巩在《齐州二堂记》中首次将民间所称「趵突」载入文字。',
+      note:'泉水含三股主泉眼，池中另有无数小泉泡如泻珠玑；冬季水汽蒸腾，尤见「云雾润蒸」之景。' },
+    { id:'guanlan-ting', zone:'core', name:'观澜亭', tag:'明嘉靖题刻', x:300, y:295, img:'guanlan-ting.jpg',
+      desc:'立于主泉池西岸，取《孟子》「观水有术，必观其澜」之意。明嘉靖十四年（1535）山东左布政使张钦题「观澜」二字，亭柱悬联「三尺不消平地雪，四时常吼半空雷」，为观三股水最经典的站位。',
+      note:'亭侧「趵突泉」「第一泉」二碑分立，清同治八年（1869）王钟霖题「第一泉」碑。' },
+    { id:'luoyuan-tang', zone:'core', name:'泺源堂', tag:'北宋始建', x:350, y:215, img:'luoyuan-tang.jpg',
+      desc:'北临趵突泉池，北宋熙宁年间曾巩建「泺源堂」「历山堂」于泺水之上以舍使客，并作《齐州二堂记》。今堂前悬赵孟頫诗句楹联「云雾润蒸华不注，波涛声震大明湖」，为咏泉第一名联。',
+      note:'堂前开阔平台正对三股水，是拍摄「趵突腾空」与古建同框的最佳角度。' },
+    { id:'shuang-yubei', zone:'core', name:'娥英祠 · 双御碑', tag:'康乾二帝', x:440, y:220, img:'shuang-yubei.webp',
+      desc:'娥英祠为纪念舜妃娥皇、女英而建，泉古称「娥英水」即缘于此。祠院内立「双御碑」：正面为康熙二十三年（1684）御书「激湍」，背面刻乾隆十三年（1748）《再题趵突泉作》，祖孙二帝手书同碑，极为罕见。',
+      note:'乾隆诗中有「拈咏名泉亦已多，氿兹实可称观止」，是帝王对趵突泉的最高评价。' },
+    { id:'wanghe-ting', zone:'core', name:'望鹤亭 · 来鹤桥', tag:'趵突八景', x:455, y:285, img:'wanghe-ting.jpg',
+      desc:'跨泉池东架来鹤桥，桥畔望鹤亭明代称「漱玉亭」「溪亭」，清乾隆年间因相传有仙鹤翔集改名「来鹤亭」，后称望鹤亭。自古为文人品茗、赏泉、吟诗之处，「望鹤品茗」列趵突八景之一。',
+      note:'冬日水汽升腾，亭桥隐现于雾霭之中，是园区最具仙气的一角。' },
+
+    // 贰 · 漱玉词韵
+    { id:'shuyu-quan', zone:'ciyun', name:'漱玉泉', tag:'李清照故居传说', x:610, y:290, img:'shuyu-quan.jpg',
+      desc:'泉名取自《世说新语》「漱石枕流」，金《名泉碑》、明晏璧《七十二泉诗》、清郝植恭《七十二泉记》均著录。相传宋代女词人李清照少年时常于此掬水梳妆、吟诗填词，其词集即名《漱玉词》。',
+      note:'池水自南壁漫石溢出，串串水泡飘至水面散裂，声若漱玉。' },
+    { id:'liqingzhao', zone:'ciyun', name:'李清照纪念堂', tag:'1959 年建', x:610, y:225, img:'liqingzhao.jpg',
+      desc:'坐落于漱玉泉北，始建于 1959 年，占地 4000 余平方米，为宋代四合院式建筑。郭沫若题「李清照纪念堂」匾额及「一代词人」「传颂千秋」屏风，楹联「大明湖畔趵突泉边，故居在垂杨深处；漱玉集中金石录里，文采有后主遗风」广为传诵。',
+      note:'展陈以图文、书画出李清照生平与词学成就，是全国规模最大的李清照专题纪念场馆。' },
+    { id:'yian-jiuju', zone:'ciyun', name:'易安旧居', tag:'2001 年建', x:700, y:235, img:'yian-jiuju.jpg',
+      desc:'2001 年建成，与纪念堂相邻，以院落、书房与词境小品复原李清照（号易安居士）及其夫赵明诚「赌书泼茶」的书斋生活，与《金石录》《漱玉词》相互映照。',
+      note:'院落清幽，适合静读《如梦令》《一剪梅》等名篇。' },
+    { id:'liuxu-quan', zone:'ciyun', name:'柳絮泉', tag:'七十二名泉', x:570, y:320, img:'liuxu-quan.jpg',
+      desc:'位于漱玉泉西，池壁大理石砌成，四周垂柳多株。泉水常流，泉沫纷繁如柳絮飞舞，故名。金《名泉碑》列「柳絮，金线东」，明晏璧作《七十二泉诗》咏之。',
+      note:'春日柳丝拂水，泉花与柳絮同飞，是漱玉片区最富诗意的一处。' },
+    { id:'jinxian-quan', zone:'ciyun', name:'金线泉', tag:'北宋已著录', x:550, y:255, img:'jinxian-quan.jpg',
+      desc:'济南奇泉。北宋王辟之《渑水燕谈录》（1094）载：「池心南北有金线一道隐起水面，以油滴一隅，则线纹远去，或以杖乱之，则线辄不见。」水盛时两股泉流在水面相交成线，阳光映照如金，故名。',
+      note:'《老残游记》中老残与士子寻「金线」一段，写的便是此泉；惜今水势多不复旧观。' },
+
+    // 叁 · 竹园艺苑
+    { id:'wanzhu-yuan', zone:'garden', name:'万竹园', tag:'元代始建', x:120, y:275, img:'wanzhu-yuan.jpg',
+      desc:'始建于元代，因园中多竹得名。明隆庆年间为历城人殷士儋「通乐园」，清康熙间诗人王苹居此名「二十四泉草堂」，民国初为张怀芝私园。全园 3 套院落、13 个庭院、186 间房舍，石雕、木雕、砖雕并称「三绝」，1986 年定为省级文保单位。',
+      note:'兼取北京王府、江南庭院与济南四合院之长，泉水穿庭入户，有「庭院深深深几许」之致。' },
+    { id:'likuchan', zone:'garden', name:'李苦禅纪念馆', tag:'1986 年开馆', x:120, y:340, img:'likuchan.jpg',
+      desc:'设于万竹园内。李苦禅（1899—1983）为当代大写意花鸟画大家，享有「南潘（天寿）北李（苦禅）」之誉。1985 年其家人遵遗嘱将遗作、名人字画与文物捐予济南，纪念馆常年陈列并举办书画展。',
+      note:'画境与竹影泉声相融，是园区最具笔墨气韵的院落。' },
+    { id:'cangyuan', zone:'garden', name:'沧园 · 王雪涛纪念馆', tag:'1964 年建', x:700, y:420, img:'cangyuan.jpg',
+      desc:'位于公园东南隅，1964 年为纪念明代「后七子」领袖、济南诗人李攀龙（号沧溟先生）而建，「沧园」之名即取于此。园内十余株腊梅冬春竞放，「沧园探梅」列趵突八景。1987 年设王雪涛纪念馆，藏其遗作及文房用具 212 件。',
+      note:'分「无陋山庄」「萝月堂」「藕华楼」等展厅，小写意花鸟与腊梅清影相映。' },
+    { id:'baixue-lou', zone:'garden', name:'白雪楼', tag:'纪念李攀龙', x:620, y:430, img:'baixue-lou.jpg',
+      desc:'后人为纪念明代文学家李攀龙建于无忧泉畔。李攀龙济南有三处白雪楼，此为其读书会友、藏书吟咏之处的纪念建筑。「白雪楼」取《白雪》古调高洁之意，与沧园共同构成园区明诗文脉。',
+      note:'楼前几天一泓，冬雪时红栏覆白，景致最清。' },
+    { id:'shangzhi-tang', zone:'garden', name:'尚志堂', tag:'尚志书院旧址', x:540, y:410, img:'shangzhi-tang.webp',
+      desc:'位于金线泉畔，源自清末山东巡抚丁宝桢创办的尚志书院。书院曾酝酿一代英才，丁宝桢亦因「宫保鸡丁」闻名。今院内回廊修竹，与金线泉、白云泉诸景相连，是园中静赏园林建筑之处。',
+      note:'清同治间创建，取《孟子》「尚志」之意，寄托士人砥砺志向之愿。' },
+
+    // 肆 · 泺苑水街
+    { id:'luoyuan-jie', zone:'shuijie', name:'泺苑民俗文化街', tag:'前街后河', x:230, y:145, img:'luoyuan-jie.jpg',
+      desc:'位于景区西北部，以青石板铺街、小桥连廊、泉水绕户，复现老济南「前街后河、清泉石上流」的市井风貌。廊、榭、阁错落，间布老济南民俗陈列，是观泉之外体验泉城日常生活的去处。',
+      note:'街巷尺度亲切，适合放慢脚步，看居民与游人共饮一脉泉水。' },
+    { id:'qingshi-liushui', zone:'shuijie', name:'清泉石上流', tag:'亲水戏水', x:350, y:145, img:'qingshi-liushui.jpg',
+      desc:'泺苑内泉池高于地面，泉水漫溢石板，形成浅浅清流。夏日亲子多在此掬水、戏水，是景区最具烟火气的亲水空间；周边泉水直饮点可接取清冽泉水。',
+      note:'盛水期水流漫过青石，与「家家泉水，户户垂杨」的济南意象最为贴合。' },
+    { id:'guishi', zone:'shuijie', name:'龟石', tag:'济南第一名石', x:460, y:140, img:'guishi.jpg',
+      desc:'漱玉泉东侧太湖石，高约 4 米、重 8 吨，具「皱、瘦、透、秀」之姿。原为元代散曲家张养浩所藏「四大灵石」（龙、凤、龟、麟）之一，龙石下落不明、凤麟二石已损，唯龟石独存，堪称「济南第一名石」。',
+      note:'民间有「龟石前照相可延年益寿」之说，故游人多驻足留影。' },
+    { id:'wusan', zone:'shuijie', name:'「五三」纪念园', tag:'爱国主义教育基地', x:620, y:140, img:'wusan.jpg',
+      desc:'为纪念 1928 年日本帝国主义在趵突泉畔制造的「五三」惨案而建，占地 2600 平方米，由「五三」亭、「五三」纪念馆、入口牌坊与警世钟台组成，是山东省爱国主义教育基地。',
+      note:'园内陈列蔡公时烈士铜像及历史照片、实物，庄重肃穆，与泉声相映，提醒后人勿忘国耻。' }
+  ];
+
+  /* 景区参考坐标（GCJ-02，据公开 POI 检索；标注「约」者为依据园区方位的近似落点，供位置核对参考） */
+  const PARK_CENTER = [36.66110, 117.01600];
+  const GEO = {
+    'baotu-quan':    [36.660980, 117.015480],
+    'guanlan-ting':  [36.660870, 117.015232],
+    'luoyuan-tang':  [36.660989, 117.015372],
+    'shuang-yubei':  [36.660920, 117.015150], // 约：观澜桥、泺源堂西侧
+    'wanghe-ting':   [36.661041, 117.015630],
+    'shuyu-quan':    [36.661363, 117.016814],
+    'liqingzhao':    [36.661847, 117.016684],
+    'yian-jiuju':    [36.661920, 117.016780], // 约：紧邻李清照纪念堂
+    'liuxu-quan':    [36.661270, 117.016524],
+    'jinxian-quan':  [36.661389, 117.016235],
+    'wanzhu-yuan':   [36.660181, 117.014530],
+    'likuchan':      [36.660412, 117.014465],
+    'cangyuan':      [36.660234, 117.016432],
+    'baixue-lou':    [36.660441, 117.015730],
+    'shangzhi-tang': [36.661377, 117.016024],
+    'luoyuan-jie':   [36.662450, 117.015700], // 约：泺苑北部水街
+    'qingshi-liushui':[36.662200, 117.015550], // 约：泺苑亲水区
+    'guishi':        [36.661465, 117.016089],
+    'wusan':         [36.662403, 117.017340],
+    '南门':          [36.659784, 117.015830],
+    '北门':          [36.663696, 117.015714],
+    '东门':          [36.661189, 117.017625]
+  };
+
+  /* 文化热力：每首诗词/记载归属片区与人物类型，由本页数据实时统计 */
+  const kindLabel = { record:'历史记载', poem:'诗词', imperial:'帝王题咏' };
+
+  const CHRONICLE = [
+    // 先秦
+    { era:'先秦', year:'前 694 年', title:'《春秋》「公会齐侯于泺」', kind:'record', zone:'core', figure:'鲁桓公 · 齐襄公',
+      text:'鲁桓公十八年春，「公会齐侯于泺」。泺即泺水之源，后世指认为今趵突泉一带。济南古称「泺邑」，即因泺水得名；这是趵突泉见于史籍之始。',
+      src:'《春秋》鲁桓公十八年；观澜亭西侧「观澜」碑阴刻此条' },
+    // 北魏
+    { era:'北魏', year:'约 6 世纪', title:'郦道元《水经注 · 济水》', kind:'record', zone:'core', figure:'郦道元',
+      text:'「济水又东北，泺水入焉。水出历城县故城西南，泉源上奋，水涌若轮。」又载：「俗谓之娥姜（一作娥英）水也，以泉源有舜妃娥英庙故也。」「泉源上奋，水涌若轮」遂成后世咏泉之定评。',
+      src:'《水经注》卷八《济水》' },
+    // 北宋
+    { era:'北宋', year:'1072 年', title:'曾巩《齐州二堂记》', kind:'record', zone:'core', figure:'曾巩',
+      text:'「自（渴马）崖以北，至历城之西，盖五十里，而有泉涌出，高或至数尺，其旁之人名之曰『趵突』之泉」「趵突之泉冬温，泉旁之蔬甲经冬常荣，故又谓之温泉」。曾巩知齐州时建泺源堂、历山堂，首次将民间「趵突」之名写入文献，并称「齐多甘泉，冠于天下」。',
+      src:'《元丰类稿》；天下第一泉风景区官网' },
+    { era:'北宋', year:'1072 年', title:'趵突泉', kind:'poem', zone:'core', figure:'曾巩', form:'七言律诗',
+      text:'一派遥从玉水分，暗来都洒历山尘。\n滋荣冬茹温常早，润泽春茶味更真。\n已觉路傍行似鉴，最怜沙际涌如轮。\n曾成齐鲁封疆会，况托娥英诧世人。',
+      src:'搜韵', sy:220263 },
+    { era:'北宋', year:'1095 年', title:'将别历下二首 其一', kind:'poem', zone:'core', figure:'晁补之', form:'七言绝句',
+      text:'来见红蕖隘渚香，归涂未变柳梢黄。\n殷勤趵突溪中水，相送扁舟向汶阳。',
+      src:'搜韵', sy:196043 },
+    // 金
+    { era:'金', year:'12—13 世纪', title:'金《名泉碑》与元好问《济南行记》', kind:'record', zone:'core', figure:'元好问 · 于钦转录',
+      text:'金代立《名泉碑》，列济南七十二名泉，趵突居首；原碑不存，赖元代于钦《齐乘》卷二转录得传。金人元好问《济南行记》称「瀑流泉（趵突泉旧称）在城之西南，泉，泺水源也」，并记「济南名泉七十有二」。',
+      src:'《齐乘》卷二；《济南行记》' },
+    // 元
+    { era:'元', year:'元初', title:'趵突泉 其一', kind:'poem', zone:'core', figure:'胡祇遹', form:'七言律诗',
+      text:'积厚源深伏洑洄，何年择地擘山开。\n石根怒激亭亭立，海气寒催滚滚来。\n正喜茶瓜湔玉雪，只愁风雨涌云雷。\n尘缨汗服初公退，野友来临共一杯。',
+      src:'搜韵', sy:1514412 },
+    { era:'元', year:'元', title:'趵突泉歌（节选）', kind:'poem', zone:'core', figure:'王恽', form:'歌行',
+      text:'沇流峻发王屋颠，世以独达神其源。\n不知悍駃势所激，玉虹那待冯夷鞭。\n洑流渴马穿历背，海眼洞彻开龙渊。\n……\n云鱼吹浪雪涛涌，鳞屋击鼓春雷翻。',
+      src:'搜韵', sy:1383365 },
+    { era:'元', year:'元初', title:'酹江月 · 赋济南风景和东坡韵（节选）', kind:'poem', zone:'core', figure:'张之翰', form:'词',
+      text:'南山北济，算难尽，十二全齐风物。\n平地华峰天一柱，鹊倚岩岩青壁。\n金线横波，真珠出水，趵突喷寒雪。\n无穷潇洒，品题宜有才杰。',
+      src:'搜韵', sy:260165 },
+    { era:'元', year:'元', title:'趵突泉', kind:'poem', zone:'core', figure:'赵孟頫', form:'七言律诗',
+      text:'泺水发源天下无，平地涌出白玉壶。\n谷虚久恐元气泄，岁旱不愁东海枯。\n云雾润蒸华不注，波涛声震大明湖。\n时来泉上濯尘土，冰雪满怀清兴孤。',
+      src:'搜韵', sy:476162, note:'五、六句今悬为泺源堂楹联，是咏趵突泉最负盛名之作。' },
+    { era:'元', year:'元', title:'趵突泉', kind:'poem', zone:'core', figure:'张养浩', form:'七言律诗',
+      text:'绕栏惊视重徘徊，流水缘何自作堆。\n三尺不消平地雪，四时常吼半天雷。\n深通沧海愁波尽，怒撼秋涛恐岸摧。\n每过尘怀为潇洒，斜阳欲没未能回。',
+      src:'搜韵', sy:883070 },
+    { era:'元', year:'元', title:'趵突泉', kind:'poem', zone:'core', figure:'张养浩', form:'五言古诗',
+      text:'物平莫如水，堙阻乃有声。\n云胡在坦夷，起立若纷争。\n无乃沧溟穴，漏泄元气精。\n不然定鬼物，搏激风涛惊。\n奇观天下无，每过烦襟清。',
+      src:'搜韵', sy:476916 },
+    { era:'元', year:'元', title:'济南张智夫八十诗云庄（节选）', kind:'poem', zone:'garden', figure:'宋褧', form:'七言律诗',
+      text:'闻道仙翁乐事多，几曾衰槁坐鸡窝。\n华峰月冷云横久，趵突泉甘酒热过。\n少壮争询三叟寿，光阴未尽百年歌。',
+      src:'搜韵', sy:389606 },
+    // 明
+    { era:'明', year:'元末明初', title:'趵突泉', kind:'poem', zone:'core', figure:'汪广洋', form:'七言律诗',
+      text:'济南泉有七十二，趵突泉当第一流。\n山谷幽深开虎穴，水心明白现鳌头。\n月升银海波涛涌，露湿金茎沆瀣浮。\n骑马远来閒洗耳，怕闻丝竹沸清秋。',
+      src:'搜韵', sy:717715 },
+    { era:'明', year:'永乐二年（1404）', title:'济南七十二泉诗 其一 趵突泉', kind:'poem', zone:'core', figure:'晏璧', form:'七言绝句',
+      text:'渴马崖前水满川，江心泉迸蕊珠圆。\n济南七十泉流乳，趵突洵称第一泉。',
+      src:'搜韵', sy:878784, note:'「第一泉」之名最早见于传世诗歌，晏璧并作《七十二泉诗》遍咏诸泉。' },
+    { era:'明', year:'弘治十七年（1504）', title:'趵突泉和韵', kind:'poem', zone:'core', figure:'王守仁', form:'七言律诗',
+      text:'泺水特起根虚无，下有鳌窟连蓬壶。\n绝喜坤灵能尔幻，却愁地脉还时枯。\n惊湍怒涌喷石窦，流沫下泻翻云湖。\n月色照衣归独晚，溪边瘦影伴人孤。',
+      src:'搜韵', sy:883071, note:'王阳明任山东乡试主考官时游宴趵突泉，步赵孟頫韵作此诗，刻石立于泉上。' },
+    { era:'明', year:'明', title:'饮趵突泉', kind:'poem', zone:'core', figure:'王廷相', form:'五言律诗',
+      text:'济水东来伏，泉开涌玉林。\n恍疑焦釜沸，翻讶石堂沉。\n作泽随云远，成波助海深。\n春回潜跃遂，郁有羡鱼心。',
+      src:'搜韵', sy:883072 },
+    { era:'明', year:'明', title:'趵突泉', kind:'poem', zone:'core', figure:'王越', form:'七言律诗',
+      text:'一泓清气涌波澜，几度曾于醉里看。\n玉杵乱舂珠颗碎，冰壶倒浸雪花寒。\n龙吹海沫潮声急，鬼刳山根石眼宽。\n谁为苍生作霖雨，天瓢携取上云端。',
+      src:'搜韵', sy:775044 },
+    { era:'明', year:'明', title:'趵突泉', kind:'poem', zone:'core', figure:'薛章宪', form:'五言古诗',
+      text:'觱沸趵突泉，发源自王屋。\n洑流溢为荥，迤逦陶丘北。\n黄山渴马厓，入地乃更伏。\n潜行五十里，突尔出平陆。\n……\n乍似沧浪水，浴出三白鹄。',
+      src:'搜韵', sy:820132 },
+    { era:'明', year:'明', title:'济南名泉歌（并引·节选）', kind:'poem', zone:'ciyun', figure:'郑潜', form:'七言古诗',
+      text:'济南名泉七十二，我欲历览无端倪。\n玉环金线互联络，芙蓉柳絮迷东西。\n……\n登州道士漱玉至，金沙观音洗钵携。\n……\n共观趵突雪争立，常愿无忧云会栖。',
+      src:'搜韵', sy:414647 },
+    // 明末清初
+    { era:'明末清初', year:'清初', title:'趵突泉 其一', kind:'poem', zone:'core', figure:'吴伟业', form:'五言律诗',
+      text:'似瀑悬何处，飞来绝壑风。\n伏流根窈渺，跳沫拂虚空。\n石破奔泉上，云埋废井通。\n错疑人力巧，天地桔槔中。',
+      src:'搜韵', sy:870068 },
+    { era:'明末清初', year:'顺治年间', title:'趵突泉', kind:'poem', zone:'core', figure:'施闰章', form:'五言古诗',
+      text:'劳生惭物役，越郭就临眺。\n溰溰涌寒泉，渊渊发地窍。\n天吴翠旂翻，白龙长尾掉。\n荇藻冬青葱，雪月宵照耀。\n……\n停策漱潺湲，荡胸归要妙。',
+      src:'搜韵', sy:969114, note:'施闰章任山东提督学政时作《趵突泉来鹤桥记》，称「三穴觱沸，高数尺」。' },
+    { era:'明末清初', year:'明末清初', title:'趵突泉上白雪楼', kind:'poem', zone:'garden', figure:'施闰章', form:'七言律诗',
+      text:'傍水新移白雪楼，凭虚霁色俯齐州。\n青冥古木垂天暗，日夜寒泉拂槛流。\n词客登临还作赋，岳云缭绕故生愁。\n鲍山东望成今古，草阁榛芜玉露秋。',
+      src:'搜韵', sy:970936 },
+    // 清
+    { era:'清', year:'康熙二十三年（1684）', title:'趵突泉', kind:'imperial', zone:'core', figure:'康熙帝 · 玄烨', form:'五言律诗',
+      text:'十亩风潭曲，亭间驻羽旂。\n鸣涛飘素练，迸水溅珠玑。\n汲杓旋烹鼎，侵阶暗湿衣。\n似从银汉落，喷作瀑泉飞。',
+      src:'搜韵', sy:762078, note:'同年十月庚子，康熙南巡至济南，于趵突泉亭大书「激湍」二字，今刻双御碑正面。' },
+    { era:'清', year:'康熙年间', title:'趵突泉留题源清流洁四字', kind:'imperial', zone:'core', figure:'康熙帝 · 玄烨', form:'七言绝句',
+      text:'突兀泉声涌净波，东流远近浴羲和。\n源清分派白云洁，不虑浮沙污水涡。',
+      src:'搜韵', sy:762261 },
+    { era:'清', year:'康熙二十三年（1684）', title:'趵突泉赋（节选）', kind:'record', zone:'core', figure:'蒲松龄',
+      text:'「泺水之源，发自王屋；为济为荥，时见时伏……」「突三峰而直上，散碎锦而成漪」「冬雾蒸而作暖，夏气缈而生凉」「其清则游鳞可数，其味则瀹茗增香」。结以「海内之名泉第一，齐门之胜地无双」，并记康熙驾临题「激湍」之事。',
+      src:'《趵突泉赋》；济南府县志' },
+    { era:'清', year:'雍正年间', title:'趵突泉应制（限七阳韵）', kind:'imperial', zone:'core', figure:'雍正帝 · 胤禛', form:'七言律诗',
+      text:'历下重临羽旆扬，名泉漾漾丽池光。\n拂开玉镜涵天影，看涌银涛喷雪香。\n睿藻昔曾悬日月，恩辉今又照沧浪。\n温然乳液通灵脉，派引阳和浩劫长。',
+      src:'搜韵', sy:587473 },
+    { era:'清', year:'乾隆十三年（1748）', title:'恭依皇祖趵突泉诗韵', kind:'imperial', zone:'core', figure:'乾隆帝 · 弘历', form:'五言律诗',
+      text:'穹碑瞻圣藻，古寺驻春旂。\n即景清明日，湔裙大小玑。\n波心翻雪练，石齿漾苔衣。\n对此蠲尘虑，从添逸兴飞。',
+      src:'搜韵', sy:783778, note:'乾隆四天内两度游趵突泉，初游步祖父康熙诗韵作此首。' },
+    { era:'清', year:'乾隆十三年（1748）', title:'再题趵突泉', kind:'imperial', zone:'core', figure:'乾隆帝 · 弘历', form:'七言古诗',
+      text:'济南城南古观里，别开仙境非尘市。\n致我清跸两度临，却为突泉三窦美。\n喷珠屑玉各澜翻，孕鲁育齐相鼎峙。\n汇为圆池才数亩，放泺达江从此始。\n……\n拈咏名泉亦已多，氿兹实可称观止。\n曾闻地灵古所云，屯膏殄亨恐非理。\n拟唤天龙醒痴眠，今宵一洒功德水。',
+      src:'搜韵', sy:783780, note:'刻于康熙「激湍」碑之背，即今娥英祠「双御碑」；自注「是日至此拈香祈雨故云」。' },
+    { era:'清', year:'乾隆十三年（1748）', title:'珍珠泉（节选）', kind:'imperial', zone:'core', figure:'乾隆帝 · 弘历', form:'五言古诗',
+      text:'济南多名泉，岳阴水所潴。\n其中孰巨擘，趵突与珍珠。\n趵突固已佳，稍藉人工夫。\n珍珠擅天然，创见讶仙区。\n卓冠七十二，分汇大明湖。',
+      src:'搜韵', sy:265809 },
+    { era:'清', year:'乾隆七年（1742）', title:'任弘远《趵突泉志》刊行', kind:'record', zone:'core', figure:'任弘远',
+      text:'济南文人任弘远所著《趵突泉志》正式刊行，收录历代趵突泉诗文二百余首（篇），是天下名泉第一部专志，兼具地方名物志与文学总集价值。',
+      src:'《趵突泉志》；山东文化经典' },
+    { era:'清', year:'顺治—康熙间', title:'由来鹤桥登楼观趵突泉 其一', kind:'poem', zone:'core', figure:'王士禛', form:'五言律诗',
+      text:'南郭山泉好，登临复此楼。\n碧晴诸岫雨，绿淡一泓秋。\n晓日浮沙碛，明玕出静流。\n翳然林水处，吾意已沧洲。',
+      src:'搜韵', sy:1827657, note:'王士禛另作《来鹤楼观趵突泉》，「伏流生急雪，惊瀑起文禽」亦传诵一时。' },
+    { era:'清', year:'康熙年间', title:'趵突泉歌（节选）', kind:'poem', zone:'core', figure:'田雯', form:'七言古诗',
+      text:'十年不到趵突泉，今夕观泉颇詄荡。\n乍听只疑地肺坼，坐久如闻江鼍涨。\n澄泓一池竹树深，吞纳千溪亭榭旷。\n……\n独有趵突绝神奇，王屋倒泻夸娥创。\n崩裂不闻海髓乾，喷薄直从石窍上。',
+      src:'搜韵', sy:905909 },
+    { era:'清', year:'康熙年间', title:'济南杂诗九首 其三', kind:'poem', zone:'core', figure:'宋荦', form:'七言绝句',
+      text:'觱沸惊看趵突泉，来从玉屋世争传。\n署书留得君王笔，不数鸥波七字篇。',
+      src:'搜韵', sy:904670, note:'「署书留得君王笔」即指康熙御题「激湍」。' },
+    { era:'清', year:'康熙年间', title:'南巡扈从诗十八首 其四 扈从观趵突珍珠二泉（节选）', kind:'poem', zone:'core', figure:'张英', form:'五言古诗',
+      text:'济水性沉劲，隐见多伏流。\n趵突历城嵎，喷薄声飕飕。\n澄波涵曲沼，玉峰对层楼。\n雪涛涌银瓮，朱槛翔白鸥。\n……\n昔已邀天步，今复驻彩斿。\n宸章炳星日，光芒射潜虬。',
+      src:'搜韵', sy:901089 },
+    { era:'清', year:'乾隆癸酉（1753）', title:'游趵突泉（节选）', kind:'poem', zone:'core', figure:'蒋士铨', form:'七言古诗',
+      text:'济水隐现如龙形，入坎出坎绝羁靮。\n澄波散作千万泉，破险穿幽斗喧寂。\n水能上猎失本性，孰凿地窍同莲菂。\n迅奋不受土脉制，三窟齐开奏刀砉。',
+      src:'搜韵', sy:1059203 },
+    { era:'清', year:'乾隆年间', title:'趵突泉（节选）', kind:'poem', zone:'core', figure:'翁方纲', form:'五言古诗',
+      text:'滥泉咏毕沸，正出维其深。\n兹源泺所伏，澄涌无古今。\n秋晴势未壮，我来脉初寻。\n金沙四潆绕，碧藻閒浮沈。\n奔腾一气间，髣髴三渊临。',
+      src:'搜韵', sy:1140277 },
+    { era:'清', year:'乾隆壬子（1792）', title:'访王秋史二十四泉草堂遗址二首 其一', kind:'poem', zone:'garden', figure:'翁方纲', form:'七言律诗',
+      text:'趵突泉连望水泉，颓垣古树但荒烟。\n诗名直接渔洋后，豪气犹追白雪前。\n黄叶至今飞历下，金舆竟不属棠川。\n寻源实欲论风雅，每溯遗闻励后贤。',
+      src:'搜韵', sy:1140278, note:'王苹康熙间居万竹园，名其屋曰「二十四泉草堂」，此诗凭吊其遗址。' },
+    { era:'清', year:'嘉庆己未（1799）', title:'趵突泉', kind:'poem', zone:'core', figure:'何绍基', form:'七言绝句',
+      text:'泺水源头大是奇，千年趵突有神机。\n人工天匠难窥察，万斛珠玑尽倒飞。',
+      src:'搜韵', sy:1331088 },
+    { era:'清', year:'清末', title:'趵突泉', kind:'poem', zone:'core', figure:'魏源', form:'五言律诗',
+      text:'三潜三见后，一喷一醒中。\n万斛珠玑玉，连潭雷雨风。\n大明湖水照，华不注山同。\n水月全城贯，东南信禹功。',
+      src:'搜韵', sy:1003021 },
+    { era:'清', year:'清', title:'趵突泉', kind:'poem', zone:'core', figure:'顾我锜', form:'七言古诗',
+      text:'济南城西天下绝，珍珠金线交横发。\n伏流到此倏复通，平地跳出三白龙。\n初疑风雨至，万籁翻空波撼地。\n继若骊宫倾，珠玑瑟瑟腾光晶。',
+      src:'搜韵', sy:714027 },
+    { era:'清', year:'清', title:'齐天乐 · 趵突泉（节选）', kind:'poem', zone:'core', figure:'凌廷堪', form:'词',
+      text:'阿谁谋报中央德，空山凿成三窍。\n水欲腾天，泉能拔地，信是神工奇巧。\n峰峦四绕。\n看鸣玉跳珠，汇成清沼。\n涌若车轮，措辞唯有郦元妙。',
+      src:'搜韵', sy:954823 },
+    { era:'清', year:'清', title:'趵突泉联', kind:'poem', zone:'shuijie', figure:'石韫玉', form:'对联',
+      text:'画阁镜中看，幻作神仙福地；\n飞泉云外听，写成山水清音。',
+      src:'搜韵', sy:836834 },
+    { era:'清', year:'光绪年间', title:'《老残游记》写金线泉与三股水', kind:'record', zone:'core', figure:'刘鹗',
+      text:'「三股大泉，从池底冒出，翻上水面有二、三尺高。据土人云：『当年冒起有五六尺高。』」又写老残于金线泉侧头觅「金线」一段，生动记录清末泉况与民间传说。',
+      src:'《老残游记》第三回' },
+    // 近现代
+    { era:'近现代', year:'1956 年', title:'趵突泉公园辟建与当代题额', kind:'record', zone:'shuijie', figure:'郭沫若等',
+      text:'1956 年辟建趵突泉公园；东门匾额「趵突泉」为郭沫若题写，「趵突胜景」坊为武中奇书，「观澜知源」为蒋维崧题。1959 年建李清照纪念堂，1986 年李苦禅纪念馆、1987 年王雪涛纪念馆相继开放。',
+      src:'天下第一泉风景区服务指南' },
+    { era:'近现代', year:'1909—1930 年代', title:'韬楼属题济南十二图 其四 趵突观澜', kind:'poem', zone:'shuijie', figure:'郑孝胥', form:'五言绝句',
+      text:'伏流忽涌出，如观茶鼎煎。\n安得好事人，更寻金线泉。',
+      src:'搜韵', sy:406528 },
+    // 补充：据搜韵「趵突泉」全文检索（154 首）核对筛选的重要篇目
+    { era:'元', year:'元初', title:'趵突泉 其二', kind:'poem', zone:'core', figure:'胡祇遹', form:'七言律诗',
+      text:'走天河汉绕天周，一脉分差此逆流。\n比藉浮云未成雨，要令天地便行舟。\n六阴积气喷无尽，万里溟源不可求。\n巨浸稽天行潦水，朝盈夕涸亦堪羞。',
+      src:'搜韵', sy:1514413 },
+    { era:'元', year:'元初', title:'趵突泉', kind:'poem', zone:'core', figure:'张之翰', form:'七言律诗',
+      text:'龙吐鲸喷地轴摧，初疑直上却低徊。\n簸空海藏汤千沸，蹙碎山根雪一堆。\n半夜鬼工穿漏穴，终年神物护砯雷。\n飞流溅沫知多少，不隔青州万马来。',
+      src:'搜韵', sy:1099953 },
+    { era:'明', year:'元末明初', title:'丙戌入济南城', kind:'poem', zone:'core', figure:'朱善', form:'五言律诗',
+      text:'济南大藩地，七十二流泉。\n碧水营莲道，清渠灌稻田。\n王环圆且藻，金线断还连。\n趵突九堪赋，临流意洒然。',
+      src:'搜韵', sy:1970494 },
+    { era:'明', year:'明', title:'送王子俊都司经历（节选）', kind:'poem', zone:'core', figure:'林弼', form:'五言古诗',
+      text:'昔我少壮日，跃马青齐墟。\n济南我先里，于焉久踟蹰。\n历下亭已古，趵突泉尤疏。\n酌泉洗心目，翘首天海隅。\n……',
+      src:'搜韵', sy:409838 },
+    { era:'明', year:'明', title:'舟中杂咏 其二', kind:'poem', zone:'core', figure:'区大相', form:'五言绝句',
+      text:'洑流几千里，往往见清川。\n汇作荥河泽，奔为趵突泉。',
+      src:'搜韵', sy:642794 },
+    { era:'明', year:'明', title:'题历山书院东趵突泉', kind:'poem', zone:'core', figure:'吴允谦', form:'七言律诗',
+      text:'水槛亭前趵突泉，灵源分派远从天。\n初闻浙沥明珠涌，俄见澄泓一镜圆。\n灏气常凝琪树里，清光摇漾玉栏边。\n衰年已谢仙区分，此路还缠未了缘。',
+      src:'搜韵', sy:1510403, note:'朝鲜使臣燕行诗，记历山书院东侧泉景' },
+    { era:'明末清初', year:'明末清初', title:'趵突泉', kind:'poem', zone:'core', figure:'金尚宪', form:'七言绝句',
+      text:'灵源喷玉泻滔滔，水面跳珠一尺高。\n倒浸雪楼涵气象，百年文字作波涛（名虽为泉。其实汪汪一大池。）。',
+      src:'搜韵', sy:1580261, note:'朝鲜使臣金尚宪燕行所作' },
+    { era:'明', year:'明', title:'趵突泉。次王阳明韵 其一', kind:'poem', zone:'core', figure:'李民宬', form:'七言律诗',
+      text:'济南奇胜世间无，妙契仙翁藏一壶。\n雪浪炰烹泉眼涌，蛰龙喷薄尾闾枯。\n一轩潇洒漱寒玉，万象虚明开鉴湖。\n偶着冰川老居士，瑶池影里据床孤。',
+      src:'搜韵', sy:1520423, note:'朝鲜使臣李民宬步王守仁诗韵' },
+    { era:'明末清初', year:'明末清初', title:'早观趵突泉和尔律', kind:'poem', zone:'core', figure:'范景文', form:'五言古诗',
+      text:'谁使人意閒，听浪宜向晚。\n谁使澄素心，波静快平远。\n泉脉此何来，乱溅崩雪堰。\n滚滚漾冰花，斗此珠珍苑。\n……',
+      src:'搜韵', sy:460729 },
+    { era:'明末清初', year:'明末清初', title:'趵突泉涸久复涌顿还旧观', kind:'poem', zone:'core', figure:'凌义渠', form:'五言古诗',
+      text:'澄泓听视内，寻脉孰源委。\n甃石护以栏，晴雷殷赑屃。\n晓暾素气浮，急雨光珠碎。\n妄作海眼观，穴深不穿隧。\n……',
+      src:'搜韵', sy:765260, note:'记明末趵突泉一度干涸后复涌' },
+    { era:'明末清初', year:'明末清初', title:'题趵突泉', kind:'poem', zone:'core', figure:'林古度', form:'五言律诗',
+      text:'动中存至静，平里得全奇。',
+      src:'搜韵', sy:1020431 },
+    { era:'明末清初', year:'明末清初', title:'趵突泉 其一', kind:'poem', zone:'core', figure:'阎尔梅', form:'七言律诗',
+      text:'王屋源高渤海低，伏行千里注齐西。\n气通山泽相为悦，波有情文不可倪。\n初泻银河星影烂，平分珠浦夜光啼。\n将求禹绩东归处，马颊钧盘共尔题。',
+      src:'搜韵', sy:1502408 },
+    { era:'明末清初', year:'明末清初', title:'趵突泉 其二', kind:'poem', zone:'core', figure:'吴伟业', form:'五言律诗',
+      text:'不信乘空起，凭阑直溅衣。\n池平难作势，石隐定藏机。\n曲水金人立，凌波玉女归。\n神鱼鳞甲动，咫尺白云飞。',
+      src:'搜韵', sy:870069 },
+    { era:'明末清初', year:'明末清初', title:'晚寻趵突泉', kind:'poem', zone:'core', figure:'施闰章', form:'七言律诗',
+      text:'平生野兴爱清光，驻马看泉趁夕阳。\n地涌舜山争道急，源从王屋倒流长。\n旧传残碣归鲛室，新偃飞虹尽石梁。\n老我题诗重倚槛，含情独立对沧浪（往木桥皆易石。）。',
+      src:'搜韵', sy:971324 },
+    { era:'明末清初', year:'明末清初', title:'与殷伯岩傅掌雷饮趵突泉上有怀边李诸公', kind:'poem', zone:'core', figure:'申涵光', form:'五言律诗',
+      text:'近郭传灵濑，飞花漫石滩。\n影翻孤阁动，声助暮秋寒。\n见月频呼酒，怀人忽倚阑。\n昔贤游览地，指黠问黄冠。',
+      src:'搜韵', sy:1020649 },
+    { era:'清', year:'清', title:'送李上舍之济南谒新城王尚书（节选）', kind:'poem', zone:'core', figure:'朱彝尊', form:'五言古诗',
+      text:'海右惟济南，具饶山水趣。\n侧坎趵突泉，单椒华不注。\n汇为莲子湖，七桥从坦步。\n尚书宅新城，道重东山傅。\n……',
+      src:'搜韵', sy:895179 },
+    { era:'清', year:'顺治十三年（1656）', title:'来鹤楼观趵突泉', kind:'poem', zone:'core', figure:'王士禛', form:'五言律诗',
+      text:'峰峦疑印渚，鱼鸟即华林。\n曲阁清晖集，方塘积翠深。\n伏流生急雪，惊瀑起文禽。\n坐觉微风寂，朱弦空静音。',
+      src:'搜韵', sy:1825327 },
+    { era:'清', year:'顺治十四年（1657）', title:'秋日游华不注明湖趵突泉诸名胜 其三', kind:'poem', zone:'core', figure:'王士禛', form:'五言律诗',
+      text:'名泉七十二，齐都知早秋。\n潺湲虎落间，高下穿清流。\n柳絮落不已，龙居吟未收。\n此时五花簟，高卧会波楼（柳絮、龙居，皆泉名。）。',
+      src:'搜韵', sy:1825390 },
+    { era:'清', year:'清', title:'论诗绝句 其十二', kind:'poem', zone:'core', figure:'田雯', form:'七言绝句',
+      text:'吾乡边李有前民，趵突泉头墨迹新。\n眼底渔洋蚕尾外，诗人空作济南人（元遗山云有心长作济南人）。',
+      src:'搜韵', sy:906796 },
+    { era:'清', year:'清', title:'怀恩纪事诗二十四首 其六 趵突泉', kind:'poem', zone:'core', figure:'汤右曾', form:'七言绝句',
+      text:'洑流喷薄雪成堆，润物资生一窦开。\n直送恩波到东海，俱从天上发源来。',
+      src:'搜韵', sy:914857 },
+    { era:'清', year:'清', title:'趵突泉', kind:'poem', zone:'core', figure:'蒋天麟', form:'七言律诗',
+      text:'薄宦清齐岁月迁，寻幽趵突最涓涓。\n人间自是无双水，天下谁称第一泉。\n满泛波光明似雪，平分清影碧于天。\n春芽剩有家山品，分付奚奴取次煎。',
+      src:'搜韵', sy:995420, note:'「人间自是无双水，天下谁称第一泉」为传诵名句' },
+    { era:'清', year:'乾隆癸酉（1753）', title:'再游趵突泉陪桧门先生平桥觞月（节选）', kind:'poem', zone:'core', figure:'蒋士铨', form:'七言古诗',
+      text:'斜阳数骑投精蓝，偕游不啻靳倚骖。\n如逢旧书读未厌，胜地岂惜重来探。\n秋林增爽叶初脱，积潦稍减光犹涵。\n种桃道士解相识，登阁梯级行能谙。\n……',
+      src:'搜韵', sy:1059263 },
+    { era:'清', year:'清', title:'趵突泉', kind:'poem', zone:'core', figure:'王文治', form:'五言古诗',
+      text:'谁能凿地脉，窍穴沧海根。\n却疑三渊泉，乃通星宿源。\n惊湍一纡郁，伏流怒倒奔。\n飙如碎玉斗，砉若倾银盆。\n……',
+      src:'搜韵', sy:1083642 },
+    { era:'清', year:'清', title:'闱中与远山同年话趵突泉之胜用松雪韵', kind:'poem', zone:'core', figure:'铁保', form:'七言律诗',
+      text:'七十名泉近有无，潺潺趵突激冰壶。\n翻空为讶坤灵坼，临海宁愁地穴枯。\n鳌窟千寻韬日月，灵湫万里达江湖。\n试馀快领溪山趣，云影波光兴不孤。',
+      src:'搜韵', sy:1144653 },
+    { era:'近现代', year:'清末至民国', title:'木兰花 · 趵突泉', kind:'poem', zone:'core', figure:'陈曾寿', form:'词',
+      text:'清泠一勺轻千里，倦客劳尘聊与洗。\n沉吟秋柳试春茶，桑苧风流难再拟。\n小瓯还瀹明窗底，何限林泉潇洒意。\n不妨风味似江南，但莫石头城下水。',
+      src:'搜韵', sy:332553 },
+    { era:'近现代', year:'现当代', title:'济南杂诗五首选三 其一', kind:'poem', zone:'core', figure:'潘受', form:'七言绝句',
+      text:'趵突飘摇幻玉莲，珍珠荡漾袅春烟。\n济南才气东坡似，出地奇皆万斛泉（七十二泉。）。',
+      src:'搜韵', sy:329973 },
+  ];
+
+  /* 人流热力等级 1-5，基于公开报道与点位吸引力的定性示意，非实时监测 */
+  const FLOW = {
+    levels: ['低','较低','中等','较高','拥挤'],
+    basis: [
+      '2024 年国庆假期，天下第一泉景区 7 日接待游客 214.32 万人次；10 月 6 日单日 36.92 万人次，占当日济南总接待量 47.8%。',
+      '2024 年中秋假期首日，天下第一泉景区接待 10.82 万人次，其中仅趵突泉景区 2.84 万人次。',
+      '2025 年元宵灯会期间，趵突泉景区门票预订接近峰值，预计观灯高峰日客流 3 万—6 万人，发布分时预约提示。',
+      '景区在趵突泉三股水主泉群区域采取单向循环管理，并以实时客流监控控制入园量。'
+    ],
+    byTime: {
+      weekday:  { label:'平日',   note:'游客以本地市民、研学团队为主，主泉池停留时间集中。', values:{ core:4, ciyun:2, garden:2, shuijie:2 } },
+      weekend:  { label:'周末',   note:'亲子与周边游客增加，漱玉纪念堂与泺苑亲水区人流上升。', values:{ core:5, ciyun:3, garden:3, shuijie:3 } },
+      holiday:  { label:'节假日', note:'主泉池触发单向循环与限流；灯会、菊展期间北部水街与亲水区同步升温。', values:{ core:5, ciyun:4, garden:3, shuijie:4 } }
+    }
+  };
+
+  const BEST_ROUTES = [
+    { id:'avoid', name:'错峰深度线', badge:'推荐', time:'约 2.5 小时', color:'#c2455a',
+      subtitle:'先走低密度西园与东侧词韵，错峰抵主泉池，北门出园',
+      logic:'自南门入，先沿西侧低密度园林抵万竹园，再自西向东串起观澜亭、主泉池与漱玉词韵，最后经北部水街由北门出园；路线单向前推、不折返，并把主泉池安排在 10:30 前或 15:30 后，避开单向循环与限流高峰。',
+      stops:[
+        { name:'南门入园', why:'节假日南门排队通常短于东门' },
+        { name:'万竹园 · 李苦禅纪念馆', why:'十三院落曲折幽静，平日与周末人流均低' },
+        { name:'观澜亭', why:'先占西侧观泉机位，从容看三股水' },
+        { name:'趵突泉 · 泺源堂', why:'主泉池，遵循单向循环游览' },
+        { name:'娥英祠 · 双御碑', why:'康乾二帝手书，紧邻主泉而人流稍疏' },
+        { name:'望鹤亭 · 来鹤桥', why:'由东侧收束核心区视线' },
+        { name:'金线泉 · 尚志堂', why:'由园入泉，文化密度渐升' },
+        { name:'柳絮泉 · 漱玉泉 · 李清照纪念堂', why:'词韵片区核心，午前光线柔和' },
+        { name:'「五三」纪念园', why:'由东向北转入北部片区，庄重安静' },
+        { name:'龟石', why:'「济南第一名石」，顺路打卡' },
+        { name:'泺苑水街 · 清泉石上流', why:'北门方向渐次放松，亲水小憩' },
+        { name:'北门出 → 五龙潭', why:'错峰离园，顺路串联下一景区' }
+      ] },
+    { id:'classic', name:'经典首访线', badge:'首次来泉', time:'约 1.5 小时', color:'#4d8f9b',
+      subtitle:'东门入、北门出，一次收齐「天下第一泉」与李清照',
+      logic:'适合时间有限、首次到访的游客。建议 7:00—9:00 入园，先访漱玉词韵，再直奔主泉池，趁上午光线与雾气最佳时观「趵突腾空」。',
+      stops:[
+        { name:'东门 · 郭沫若题额', why:'传统起点，游客中心在侧' },
+        { name:'李清照纪念堂 · 漱玉泉', why:'先入文脉，再观泉涌' },
+        { name:'金线泉 · 尚志堂', why:'沿名泉串连，水脉清晰' },
+        { name:'泺源堂 · 趵突泉', why:'赵孟頫名联与三股水同框' },
+        { name:'观澜亭', why:'「第一泉」碑与「三尺不消平地雪」楹联' },
+        { name:'娥英祠 · 双御碑', why:'康乾祖孙同碑' },
+        { name:'望鹤亭 · 来鹤桥', why:'品泉水大碗茶' },
+        { name:'泺苑水街 · 北门出', why:'前街后河，接五龙潭' }
+      ] },
+    { id:'family', name:'亲子戏水线', badge:'亲子', time:'约 1.5 小时', color:'#b88655',
+      subtitle:'以泉水互动与园林空间为主，避开长时间排队点位',
+      logic:'南门入后先经白雪楼、沧园两处开阔庭院，再沿东侧北上至「五三」纪念园、龟石与泺苑亲水区，由北门出园接五龙潭戏水；全程顺向推进、少折返。',
+      stops:[
+        { name:'南门入园', why:'近沧园与白雪楼' },
+        { name:'白雪楼', why:'池畔开阔，便于合影' },
+        { name:'沧园', why:'庭院与腊梅，歇脚赏景' },
+        { name:'「五三」纪念园', why:'庄重肃穆，历史教育' },
+        { name:'龟石', why:'「济南第一名石」，趣味打卡' },
+        { name:'泺苑水街 · 清泉石上流', why:'浅水亲水区，夏日最受欢迎' },
+        { name:'北门出', why:'步行可达五龙潭戏水区' }
+      ] }
+  ];
+
+  return { ZONES, SITES, CHRONICLE, FLOW, BEST_ROUTES, kindLabel, GEO, PARK_CENTER };
+})();
+
+</script>
+<script>
+/* 高清官方导览图叠加标注（景区漫游点位 / 最佳路线站点与路线）
+   底图：趵突泉景区官方导览图 assets/img/baotu-official-map.jpg（1315 × 1460）
+   坐标据官方导览图上的泉池、建筑与道路位置逐一标定，供浏览参考，不作精确导航依据 */
+(() => {
+  const { ZONES, SITES, BEST_ROUTES } = window.DATA;
+  const W = 1315, H = 1460, NS = 'http://www.w3.org/2000/svg';
+  const instances = {};
+
+  /* 19 处地点 + 三座园门在官方导览图上的像素坐标 */
+  const POS = {
+    'baotu-quan': [598, 955], 'guanlan-ting': [550, 965], 'luoyuan-tang': [555, 850],
+    'shuang-yubei': [520, 910], 'wanghe-ting': [830, 960],
+    'shuyu-quan': [930, 790], 'liqingzhao': [820, 660], 'yian-jiuju': [900, 685],
+    'liuxu-quan': [945, 830], 'jinxian-quan': [935, 865],
+    'wanzhu-yuan': [210, 1020], 'likuchan': [300, 1060], 'cangyuan': [980, 1130],
+    'baixue-lou': [620, 1080], 'shangzhi-tang': [650, 820],
+    'luoyuan-jie': [665, 620], 'qingshi-liushui': [700, 675],
+    'guishi': [1000, 855], 'wusan': [850, 290],
+    '南门': [680, 1340], '北门': [680, 160], '东门': [1130, 880]
+  };
+
+  /* 标签方位，减少相邻标注互相遮挡 */
+  const DIR = {
+    'baotu-quan': 'top', 'guanlan-ting': 'left', 'luoyuan-tang': 'top',
+    'shuang-yubei': 'left', 'wanghe-ting': 'right',
+    'shuyu-quan': 'right', 'liqingzhao': 'top', 'yian-jiuju': 'right',
+    'liuxu-quan': 'right', 'jinxian-quan': 'bottom',
+    'wanzhu-yuan': 'top', 'likuchan': 'bottom', 'cangyuan': 'right',
+    'baixue-lou': 'bottom', 'shangzhi-tang': 'top',
+    'luoyuan-jie': 'left', 'qingshi-liushui': 'left',
+    'guishi': 'bottom', 'wusan': 'right'
+  };
+
+  /* 三条推荐路线每一站对应的图上落点与短名 */
+  const STOP_POS = {
+    '南门入园': [[680, 1340], '南门入园', 'bottom'],
+    '万竹园 · 李苦禅纪念馆': [[255, 1040], '万竹园', 'left'],
+    '观澜亭': [[550, 965], '观澜亭', 'left'],
+    '趵突泉 · 泺源堂': [[590, 925], '趵突泉·泺源堂', 'bottom'],
+    '娥英祠 · 双御碑': [[520, 910], '娥英祠·双御碑', 'left'],
+    '望鹤亭 · 来鹤桥': [[830, 960], '望鹤亭', 'right'],
+    '金线泉 · 尚志堂': [[790, 855], '金线泉·尚志堂', 'bottom'],
+    '柳絮泉 · 漱玉泉 · 李清照纪念堂': [[875, 755], '漱玉泉·李清照纪念堂', 'top'],
+    '「五三」纪念园': [[850, 290], '「五三」纪念园', 'right'],
+    '龟石': [[1000, 855], '龟石', 'right'],
+    '泺苑水街 · 清泉石上流': [[680, 650], '泺苑水街', 'left'],
+    '北门出 → 五龙潭': [[680, 160], '北门出', 'right'],
+    '东门 · 郭沫若题额': [[1130, 880], '东门', 'left'],
+    '李清照纪念堂 · 漱玉泉': [[875, 755], '李清照纪念堂·漱玉泉', 'top'],
+    '泺源堂 · 趵突泉': [[590, 925], '泺源堂·趵突泉', 'bottom'],
+    '泺苑水街 · 北门出': [[680, 160], '泺苑水街·北门出', 'right'],
+    '白雪楼': [[620, 1080], '白雪楼', 'bottom'],
+    '沧园': [[980, 1130], '沧园', 'right'],
+    '北门出': [[680, 160], '北门出', 'right']
+  };
+
+  const zoneColor = id => (ZONES.find(z => z.id === id) || {}).color || '#c2455a';
+  const shortName = name => name.replace(' · ', '·').replace(/[「」]/g, '');
+  const pct = ([x, y]) => ({ left: (x / W * 100) + '%', top: (y / H * 100) + '%' });
+  const svg = (t, a = {}) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const node = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+
+  function polyline(lines, pts, color, width, dash, opacity) {
+    const d = pts.map(p => p.join(',')).join(' ');
+    lines.append(svg('polyline', {
+      points: d, fill: 'none', stroke: '#ffffff', 'stroke-width': width + 6,
+      'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: opacity * .9
+    }));
+    lines.append(svg('polyline', {
+      points: d, fill: 'none', stroke: color, 'stroke-width': width,
+      'stroke-linecap': 'round', 'stroke-linejoin': 'round',
+      'stroke-dasharray': dash || '16 10', opacity
+    }));
+  }
+
+  /* 创建高清导览图容器、缩放与拖拽 */
+  function frame(containerId, mode) {
+    const el = document.getElementById(containerId);
+    if (!el) return null;
+    el.replaceChildren();
+    el.classList.remove('real-map-error');
+    el.classList.add('guide-map');
+
+    const head = node('div', 'guide-head');
+    const b = node('b', '', '趵突泉景区官方导览图');
+    const span = node('span', '', mode === 'sites'
+      ? '高清园区平面图 · 已标注 19 处点位与片区路线 · 点击圆点查看图片与简介'
+      : '高清园区平面图 · 已标注当前路线站点与顺序 · 滚轮或按钮可放大');
+    head.append(b, span);
+
+    const vp = node('div', 'guide-viewport');
+    const stage = node('div', 'guide-stage');
+    const img = node('img');
+    img.src = 'assets/img/baotu-official-map.jpg';
+    img.alt = '趵突泉景区官方导览图';
+    img.draggable = false;
+    const lines = svg('svg', { class: 'guide-lines', viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: 'none' });
+    const pins = node('div', 'guide-pins');
+    stage.append(img, lines, pins);
+    vp.append(stage);
+
+    const tools = node('div', 'g-tools');
+    const zoomIn = node('button', '', '+'), zoomOut = node('button', '', '−'), reset = node('button', 'reset', '复位');
+    zoomIn.title = '放大'; zoomOut.title = '缩小'; reset.title = '复位视图';
+    tools.append(zoomIn, zoomOut, reset);
+
+    el.append(head, vp, tools);
+
+    let scale = 1, tx = 0, ty = 0;
+    const clamp = () => {
+      const mx = Math.max(0, (scale - 1) * vp.clientWidth / 2);
+      const my = Math.max(0, (scale - 1) * vp.clientHeight / 2);
+      tx = Math.max(-mx, Math.min(mx, tx));
+      ty = Math.max(-my, Math.min(my, ty));
+    };
+    const apply = () => {
+      clamp();
+      stage.style.transform = `translate(${tx}px, ${ty}px) scale(${scale})`;
+    };
+    const setScale = v => { scale = Math.max(1, Math.min(2.6, v)); if (scale === 1) { tx = 0; ty = 0; } apply(); };
+    zoomIn.onclick = () => setScale(scale + 0.35);
+    zoomOut.onclick = () => setScale(scale - 0.35);
+    reset.onclick = () => { scale = 1; tx = 0; ty = 0; apply(); };
+    vp.addEventListener('wheel', e => {
+      e.preventDefault();
+      setScale(scale + (e.deltaY < 0 ? .18 : -.18));
+    }, { passive: false });
+
+    let drag = null;
+    vp.addEventListener('pointerdown', e => {
+      if (scale <= 1 || e.target.closest('.g-pin')) return;
+      drag = { x: e.clientX - tx, y: e.clientY - ty };
+      vp.classList.add('dragging');
+      vp.setPointerCapture(e.pointerId);
+    });
+    vp.addEventListener('pointermove', e => {
+      if (!drag) return;
+      tx = e.clientX - drag.x; ty = e.clientY - drag.y; apply();
+    });
+    const endDrag = () => { drag = null; vp.classList.remove('dragging'); };
+    vp.addEventListener('pointerup', endDrag);
+    vp.addEventListener('pointercancel', endDrag);
+
+    return { el, lines, pins, zoomIn, zoomOut, reset };
+  }
+
+  /* 景区漫游：19 处点位 + 四片区路线（当前片区高亮） */
+  function createSites(containerId) {
+    if (instances[containerId]) return instances[containerId];
+    const f = frame(containerId, 'sites');
+    if (!f) return null;
+    const { lines, pins } = f;
+
+    const zoneLines = {};
+    ZONES.forEach(z => {
+      const pts = SITES.filter(s => s.zone === z.id).map(s => POS[s.id]).filter(Boolean);
+      const g = svg('g', { class: 'g-zone-route', 'data-zone': z.id });
+      lines.append(g);
+      zoneLines[z.id] = g;
+    });
+
+    const pinNodes = {};
+    SITES.forEach(s => {
+      const p = POS[s.id]; if (!p) return;
+      const color = zoneColor(s.zone);
+      const pin = node('div', 'g-pin', '');
+      Object.assign(pin.style, pct(p));
+      pin.dataset.site = s.id;
+      pin.dataset.zone = s.zone;
+      const dot = node('button', 'g-dot', '');
+      dot.style.setProperty('--c', color);
+      dot.type = 'button';
+      dot.title = s.name + ' · 点击查看图片与简介';
+      dot.setAttribute('aria-label', s.name);
+      const label = node('span', 'g-label dir-' + (DIR[s.id] || 'top'), shortName(s.name));
+      pin.append(dot, label);
+      pin.addEventListener('click', () => {
+        if (window.RoamAPI && window.RoamAPI.openSite) window.RoamAPI.openSite(s.id);
+      });
+      pins.append(pin);
+      pinNodes[s.id] = pin;
+    });
+
+    [['南门', 'bottom'], ['北门', 'top'], ['东门', 'right']].forEach(([name, dir]) => {
+      const pin = node('div', 'g-gate dir-' + dir, name);
+      Object.assign(pin.style, pct(POS[name]));
+      pins.append(pin);
+    });
+
+    const api = {
+      mode: 'sites', embed: false,
+      focusZone(id) {
+        Object.entries(zoneLines).forEach(([k, g]) => {
+          g.replaceChildren();
+          const pts = SITES.filter(s => s.zone === k).map(s => POS[s.id]).filter(Boolean);
+          polyline(g, pts, zoneColor(k), k === id ? 7 : 4, '14 10', k === id ? .95 : .3);
+        });
+        Object.entries(pinNodes).forEach(([k, p]) => p.classList.toggle('active', SITES.find(s => s.id === k).zone === id));
+      },
+      focusSite(id) {
+        if (pinNodes[id]) pinNodes[id].classList.add('active');
+      },
+      reset() { api.focusZone(window.RoamAPI ? window.RoamAPI.current() : 'core'); f.reset.onclick(); }
+    };
+    api.focusZone(window.RoamAPI ? window.RoamAPI.current() : 'core');
+    instances[containerId] = api;
+    return api;
+  }
+
+  /* 最佳路线：在官方导览图上标注当前路线的站点序号与顺序连线 */
+  function createRoute(containerId) {
+    if (instances[containerId]) return instances[containerId];
+    const f = frame(containerId, 'route');
+    if (!f) return null;
+    const { lines, pins } = f;
+
+    const api = {
+      mode: 'route', embed: false,
+      setRoute(route) {
+        if (!route) return;
+        lines.replaceChildren();
+        pins.replaceChildren();
+        const items = route.stops.map((s, i) => {
+          const m = STOP_POS[s.name] || [[], shortName(s.name), i % 2 ? 'bottom' : 'top'];
+          return { name: m[1], pos: m[0], dir: m[2] || (i % 2 ? 'bottom' : 'top') };
+        }).filter(x => x.pos && x.pos.length === 2);
+        polyline(lines, items.map(x => x.pos), route.color, 7, '16 10', .95);
+        items.forEach((x, i) => {
+          const pin = node('div', 'g-pin g-stop', '');
+          Object.assign(pin.style, pct(x.pos));
+          const dot = node('span', 'g-dot', String(i + 1));
+          dot.style.setProperty('--c', route.color);
+          const label = node('span', 'g-label dir-' + x.dir, x.name);
+          pin.append(dot, label);
+          pins.append(pin);
+        });
+        [['南门', 'bottom'], ['北门', 'top'], ['东门', 'right']].forEach(([name, dir]) => {
+          const gate = node('div', 'g-gate dir-' + dir, name);
+          Object.assign(gate.style, pct(POS[name]));
+          pins.append(gate);
+        });
+      }
+    };
+    api.setRoute(window.RouteAPI ? window.RouteAPI.getRoute() : BEST_ROUTES[0]);
+    instances[containerId] = api;
+    return api;
+  }
+
+  function clear() {
+    Object.keys(instances).forEach(k => {
+      const el = document.getElementById(k);
+      if (el) el.replaceChildren();
+      delete instances[k];
+    });
+  }
+
+  window.RealMap = { createSites, createRoute, clear, available: () => true };
+})();
+
+</script>
+</head>
+<body>
+
+<section class="cover" id="cover" aria-label="趵突泉专题封面导入">
+  <div class="cover-bg" role="img" aria-label="趵突泉三股水正面彩绘：三股泉柱并排喷涌，观澜亭居中，垂柳与荷叶环绕"></div>
+  <div class="cover-inner">
+    <div class="cover-kicker">济南 · 天下第一泉风景区</div>
+    <h1 class="cover-title">趵突泉</h1>
+    <div class="cover-sub"><span>三股水涌 · 一脉千年</span><span class="seal">泉</span></div>
+    <p class="cover-lead">三窟鼎立，水涌若轮。自《春秋》之泺到曾巩定名、康乾御笔，<b>一泉映照一座城的文脉</b>。<br>由彩绘入画，沿地图漫游，循热力择路，读出泉池之外的济南。</p>
+    <button class="cover-enter" id="coverEnter" type="button">入 园 游 览 <small>→</small></button>
+    <div class="cover-nav" aria-label="五个部分直达入口">
+      <button type="button" data-go="index"><i>壹</i><strong>景区漫游</strong><span>四大片区 · 十九处地点</span></button>
+      <button type="button" data-go="wenyue"><i>贰</i><strong>千载文脉</strong><span>历代记载与搜韵诗词</span></button>
+      <button type="button" data-go="wenhua"><i>叁</i><strong>热力一览</strong><span>文化浓度与人流密度</span></button>
+      <button type="button" data-go="renliu"><i>肆</i><strong>最佳路线</strong><span>三条错峰观赏路线</span></button>
+      <button type="button" data-go="shuoming"><i>伍</i><strong>项目说明</strong><span>资料口径与素材出处</span></button>
+    </div>
+    <div class="cover-foot">封面为趵突泉观澜亭正面彩绘 · 全站资料仅供非商业学习浏览</div>
+  </div>
+</section>
+
+
+<header class="sitebar" id="mergedBar" hidden>
+  <a class="brand" id="backCover" href="#p=cover"><b>趵突泉</b><small>天下第一泉</small></a>
+  <nav aria-label="主导航">
+    <a href="#p=index" data-page="index" aria-current="page">景区漫游</a>
+    <a href="#p=wenyue" data-page="wenyue">千载文脉</a>
+    <a href="#p=wenhua" data-page="wenhua">热力一览</a>
+    <a href="#p=renliu" data-page="renliu">最佳路线</a>
+    <a href="#p=shuoming" data-page="shuoming">项目说明</a>
+  </nav>
+  <span class="tag">济南 · 泉城</span>
+</header>
+
+<main id="stage"></main>
+
+<footer class="foot" id="mergedFoot" hidden>
+  趵突泉景区专题 · 资料据天下第一泉风景区官网、济南文旅及公开文献整理 · 图片版权归原摄影者及发布机构所有，仅供非商业学习使用<br>
+  <a href="#p=wenyue">千载文脉</a> · <a href="#p=wenhua">热力一览</a> · <a href="#p=renliu">最佳路线</a> · <a href="#p=shuoming">项目说明与素材出处</a>
+</footer>
+
+<script type="text/plain" id="tpl-index"><main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">壹 · 景区漫游</div>
+    <h1>一泉串四区，步步入画来</h1>
+    <p class="lead">趵突泉公园占地约 10.5 公顷，以主泉池为中心，泉径交错、院落相套。本页将全园按景观与文脉分为四个片区，沿示意路线依次介绍十九处地点；点选地图圆点或右侧列表，可查看对应实景与简介。</p>
+    <div class="meta"><span><i></i>4 个片区</span><span><i></i>19 处地点</span><span><i></i>点选地标查看图片与简介</span></div>
+  </div>
+
+  <div class="hero-strip" id="heroZones" aria-label="四大片区快捷入口"></div>
+
+  <div class="roam-layout">
+    <div class="card map-card">
+      <div class="map-mode-bar">
+        <div class="switch" id="mapModeSwitch" role="group" aria-label="地图版本切换">
+          <button data-map="schematic" aria-pressed="true">简示意图</button>
+          <button data-map="real" aria-pressed="false">高清官方导览图</button>
+        </div>
+        <span class="cap" id="mapModeTip">手绘示意，按相对方位绘制，不作导航依据</span>
+      </div>
+
+      <div id="mapSchematicWrap">
+        <svg id="parkMap" viewBox="0 0 840 560" role="img" aria-label="趵突泉景区四大片区与景点示意地图">
+          <defs>
+            <pattern id="waterPat" width="18" height="18" patternUnits="userSpaceOnUse">
+              <path d="M0 9 Q4.5 5 9 9 T18 9" fill="none" stroke="#7fb2b9" stroke-width="0.7" opacity=".5"/>
+            </pattern>
+          </defs>
+          <rect x="0" y="0" width="840" height="560" rx="10" fill="#eef4f1"/>
+          <g id="mapBase"></g>
+          <g id="mapZones"></g>
+          <g id="mapRoutes"></g>
+          <g id="mapPins"></g>
+        </svg>
+        <div class="map-legend">
+          <span><i style="background:#c2455a"></i>泺源泉芯</span>
+          <span><i style="background:#4d8f9b"></i>漱玉词韵</span>
+          <span><i style="background:#6d8f60"></i>竹园艺苑</span>
+          <span><i style="background:#b88655"></i>泺苑水街</span>
+          <span>虚线为片区推荐游览顺序，点位为示意方位</span>
+        </div>
+      </div>
+
+      <div id="mapRealWrap" hidden>
+        <div id="realMap" class="real-map"></div>
+        <div class="map-legend">
+          <span><i style="background:#c2455a"></i>泺源泉芯</span>
+          <span><i style="background:#4d8f9b"></i>漱玉词韵</span>
+          <span><i style="background:#6d8f60"></i>竹园艺苑</span>
+          <span><i style="background:#b88655"></i>泺苑水街</span>
+          <span>底图为趵突泉景区官方导览图，已标注十九处点位与四片区路线，可缩放拖拽</span>
+        </div>
+      </div>
+    </div>
+
+    <aside class="card zone-panel" id="zonePanel" aria-live="polite"></aside>
+  </div>
+
+  <div class="note">两版地图可自由切换：「简示意图」按相对方位手绘，点击片区色块或卡片可切换路线；「高清官方导览图」以景区官方平面图作底，逐一标注十九处地点与片区路线，点击圆点可查看实景图片与简介。标注位置供浏览参考，实际通行请以园内导览牌为准。</div>
+</main>
+<dialog id="siteDlg" aria-labelledby="dlgTitle">
+  <button class="dlg-close" id="dlgClose" aria-label="关闭">×</button>
+  <div class="dlg-grid">
+    <img id="dlgImg" src="" alt="">
+    <div class="dlg-body">
+      <div class="zone" id="dlgZone"></div>
+      <h2 id="dlgTitle"></h2>
+      <div id="dlgTag"></div>
+      <p id="dlgDesc"></p>
+      <div class="extra" id="dlgNote"></div>
+    </div>
+  </div>
+</dialog></script>
+<script type="text/plain" id="tpl-wenyue"><main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">贰 · 千载文脉</div>
+    <h1>自《春秋》之泺，到百家题咏</h1>
+    <p class="lead">从公元前 694 年「公会齐侯于泺」，到北魏《水经注》、北宋曾巩定名，再到康乾二帝御笔与历代文人题咏，趵突泉几乎是一部浓缩的济南文化史。本页按朝代编年呈现历史记载与诗词；诗词原文均据<a href="https://sou-yun.cn/" target="_blank" rel="noopener" style="color:var(--blue-dark);text-decoration:underline">搜韵</a>检索核对，并附作品链接。</p>
+    <div class="meta"><span><i></i><b id="statTotal"></b></span><span><i></i><b id="statPoem"></b></span><span><i></i><b id="statImperial"></b></span><span><i></i>上起先秦 · 下迄近现代</span></div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group" id="kindFilters"><span>类型</span></div>
+    <div class="filter-group"><span>提示</span><small style="color:var(--muted);font-size:12px">点击「搜韵原文」可跳转核对</small></div>
+  </div>
+  <div class="era-nav" id="eraNav" aria-label="按朝代筛选"></div>
+  <div id="chronicle"></div>
+
+  <section class="card more-box" aria-label="更多诗词检索">
+    <div class="more-box-head">
+      <h2>更多历代题咏</h2>
+      <p>本页收录经核对的 <b id="statMore">0</b> 条代表性文献与诗词。搜韵「趵突泉」全文检索共 <b>154</b> 首，另有大量仅在句中提及趵突泉、或属北京玉泉「趵突」、热河与福州同名泉的作品。若需逐首查考，可点击下方「更多」直达搜韵检索结果，或按朝代、关键词继续查询。</p>
+    </div>
+    <div class="more-links">
+      <a class="more-link primary" href="https://sou-yun.cn/QueryPoem.aspx?key=%E8%B6%B5%E7%AA%81%E6%B3%89&amp;au=&amp;dy=0&amp;pt=All&amp;sic=0&amp;sc=0&amp;pm=False&amp;smo=False" target="_blank" rel="noopener">搜韵 · 趵突泉全部 154 首 ↗</a>
+      <a class="more-link" href="https://sou-yun.cn/QueryPoem.aspx?key=%E8%B6%B5%E7%AA%81%E6%B3%89&amp;au=&amp;dy=11&amp;pt=All&amp;sic=0&amp;sc=0&amp;pm=False&amp;smo=False" target="_blank" rel="noopener">更多辽金元 ↗</a>
+      <a class="more-link" href="https://sou-yun.cn/QueryPoem.aspx?key=%E8%B6%B5%E7%AA%81%E6%B3%89&amp;au=&amp;dy=12&amp;pt=All&amp;sic=0&amp;sc=0&amp;pm=False&amp;smo=False" target="_blank" rel="noopener">更多明代 ↗</a>
+      <a class="more-link" href="https://sou-yun.cn/QueryPoem.aspx?key=%E8%B6%B5%E7%AA%81%E6%B3%89&amp;au=&amp;dy=13&amp;pt=All&amp;sic=0&amp;sc=0&amp;pm=False&amp;smo=False" target="_blank" rel="noopener">更多清代 ↗</a>
+      <a class="more-link" href="https://sou-yun.cn/QueryPoem.aspx?key=%E6%B3%84%E6%BA%90&amp;au=&amp;dy=0&amp;pt=All&amp;sic=0&amp;sc=0&amp;pm=False&amp;smo=False" target="_blank" rel="noopener">相关 · 泺源 ↗</a>
+      <a class="more-link" href="https://sou-yun.cn/QueryPoem.aspx?key=%E4%B8%83%E5%8D%81%E4%BA%8C%E6%B3%89&amp;au=&amp;dy=0&amp;pt=All&amp;sic=0&amp;sc=0&amp;pm=False&amp;smo=False" target="_blank" rel="noopener">相关 · 七十二泉 ↗</a>
+    </div>
+  </section>
+
+  <div class="note">关于「乾隆御封天下第一泉」：坊间流传甚广，而乾隆十六年（1751）御制《玉泉山天下第一泉记》又以北京玉泉为「天下第一泉」，学界尚有讨论；较可靠的史实是乾隆十三年两度游趵突泉，亲题「拈咏名泉亦已多，氿兹实可称观止」。本页据实并列，不作定论。</div>
+</main>
+</script>
+<script type="text/plain" id="tpl-wenhua"><main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">叁 · 热力一览</div>
+    <h1>文脉与人群，在同一张图上</h1>
+    <p class="lead">一侧是千年沉淀的文化浓度，一侧是当下游览的人流密度。切换「文化热力图」与「人流热力图」，可以看到主泉池几乎在两种维度上都占据峰值；而外围园林与词韵片区，往往藏着更从容的观赏空间。据此，下一部分给出三条最佳路线。</p>
+    <div class="meta"><span><i></i>两张热力图</span><span><i></i>4 个片区</span><span><i></i>通往「最佳路线」的依据</span></div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group"><span>热力类型</span><div class="switch" id="heatViewSwitch">
+      <button data-view="culture" aria-pressed="true">文化热力图</button>
+      <button data-view="flow" aria-pressed="false">人流热力图</button>
+    </div></div>
+    <div class="filter-group"><span>联动</span><a class="chip" href="renliu.html">查看据此设计的最佳路线 →</a></div>
+  </div>
+
+  <!-- 视图一：文化热力 -->
+  <div id="viewCulture">
+    <div class="filter-bar">
+      <div class="filter-group"><span>观察维度</span><div class="switch" id="modeSwitch">
+        <button data-mode="all" aria-pressed="true">综合热力</button>
+        <button data-mode="literati" aria-pressed="false">文人墨客</button>
+        <button data-mode="imperial" aria-pressed="false">历代帝王</button>
+      </div></div>
+      <div class="filter-group"><span>统计基数</span><small style="color:var(--muted);font-size:12px">本页收录的 <b id="docN">0</b> 条文献与诗词</small></div>
+    </div>
+
+    <div class="mini-stats" id="miniStats"></div>
+
+    <div class="heat-grid">
+      <section class="card heat-card">
+        <h3>片区文化热力图</h3>
+        <p class="cap" id="mapCap"></p>
+        <svg id="heatMap" class="heat-svg" viewBox="0 0 840 560" role="img" aria-label="趵突泉四大片区文化热力分布"></svg>
+        <div class="scale"><span>疏</span><div class="ramp"><i style="background:#e7f0ee"></i><i style="background:#c5e2df"></i><i style="background:#8fc5c9"></i><i style="background:#e0a4a3"></i><i style="background:#c2455a"></i><i style="background:#8f2438"></i></div><span>密</span></div>
+        <p class="cap" style="margin-top:10px">同一色块按当前维度实时重算；数字为本页收录条数，非历代全量统计。</p>
+      </section>
+
+      <section class="card heat-card">
+        <h3>分类对比</h3>
+        <p class="cap">文人题咏、帝王题咏与史籍记载的片区分布</p>
+        <div class="bars" id="bars"></div>
+        <div style="margin-top:26px;border-top:1px solid var(--line);padding-top:16px">
+          <h3 style="font-size:16px">代表名人</h3>
+          <p class="cap">与本片区直接相关的可考人物</p>
+          <div id="people"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="section-title"><h2>片区热力明细</h2><small>点击片区可跳转漫游页查看景点</small></div>
+    <div class="card" style="overflow-x:auto"><table class="source-table" id="matrix"></table></div>
+
+    <div class="note"><b>口径说明</b>：据《趵突泉诗文全集》（2024），历代趵突泉古代诗 1515 首、文四十余篇；《济南泉水志》（2013）收录历代诗文五百余首（篇）。本页仅收录其中经搜韵与公开文献核对的 <b id="docN2">0</b> 条代表性条目，热力指数为「本页样本内的相对密度」，用于呈现空间倾向，不代表历代全部题咏数量，也不作学术计量结论。</div>
+  </div>
+
+  <!-- 视图二：人流热力 -->
+  <div id="viewFlow" hidden>
+    <div class="filter-bar">
+      <div class="filter-group"><span>时段</span><div class="switch" id="timeSwitch"></div></div>
+      <div class="filter-group"><span>说明</span><small style="color:var(--muted);font-size:12px">1 低 · 2 较低 · 3 中等 · 4 较高 · 5 拥挤</small></div>
+    </div>
+    <p class="note" id="timeNote" style="margin-top:0;margin-bottom:20px"></p>
+
+    <div class="heat-grid">
+      <section class="card heat-card">
+        <h3>片区人流密度热力图</h3>
+        <p class="cap">颜色越暖，代表该时段游客停留密度越高</p>
+        <svg id="flowMap" class="heat-svg" viewBox="0 0 840 560" role="img" aria-label="趵突泉景区人流密度热力分布"></svg>
+        <div class="scale"><span>疏</span><div class="ramp"><i style="background:#e7f0ee"></i><i style="background:#c5e2df"></i><i style="background:#f0dfb8"></i><i style="background:#e5b48f"></i><i style="background:#d9776b"></i><i style="background:#a82e3e"></i></div><span>密</span></div>
+      </section>
+
+      <section class="card heat-card">
+        <h3>密度分级与峰值提示</h3>
+        <p class="cap">片区相对密度估计，非实时监测</p>
+        <div class="bars" id="flowBars"></div>
+        <div style="margin-top:22px;border-top:1px solid var(--line);padding-top:16px">
+          <h3 style="font-size:16px">公开客流依据</h3>
+          <ul id="basisList" style="padding-left:20px;font-size:12px;color:var(--ink2);line-height:1.9"></ul>
+        </div>
+      </section>
+    </div>
+    <div class="note"><b>数据边界</b>：景区未公开分片区逐时客流数据，此处等级为基于公开客流报道与点位吸引力的定性示意，不是实时监测，出行请以景区现场公告为准。</div>
+  </div>
+</main>
+</script>
+<script type="text/plain" id="tpl-renliu"><main class="wrap">
+  <div class="page-head">
+    <div class="eyebrow">肆 · 最佳路线</div>
+    <h1>先外围，后泉芯，避开人潮</h1>
+    <p class="lead">把「热力一览」中的文化浓度与三档人流密度叠在一起看，规律很清楚：主泉池文化最盛、人流也最密，而园林与词韵片区相对疏朗。以下三条路线据此设计，遵循「先游低密度外围片区、后抵主泉核心，减少折返」的原则，分别对应错峰深度、经典首访与亲子戏水三种需求。</p>
+    <div class="meta"><span><i></i>由两类热力推导</span><span><i></i>三条推荐路线</span><span><i></i>路线站点落点示意</span></div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group"><span>热力依据</span><a class="chip" href="wenhua.html#heat=flow">← 回看人流热力图</a></div>
+    <div class="filter-group"><span>文化维度</span><a class="chip" href="wenhua.html#heat=culture">查看文化热力图 →</a></div>
+  </div>
+
+  <div class="section-title"><h2>决策依据：三档时段 × 四大片区</h2><small>文化价值高 × 人流较低 = 更从容的观赏体验</small></div>
+  <div class="card" style="overflow-x:auto"><table class="source-table" id="flowMiniTable"></table></div>
+  <div class="note"><b>错峰建议</b>：节假日优先 7:00—9:00 或 16:00 后入园；主泉池 10:30—15:30 常触发单向循环与限流，建议先游外围片区、后抵核心泉池，并留意景区实时公告。人流等级为定性示意，非景区实时监测数据。</div>
+
+  <div class="section-title"><h2>选择一条路线</h2><small>点击路线标签，查看逐站说明与地图落点</small></div>
+  <div class="route-tabs" id="routeTabs"></div>
+  <div class="route-layout">
+    <section class="card route-card" id="routeCard"></section>
+    <section class="card route-card">
+      <h3>路线在地图上的落点</h3>
+      <p class="cap" id="routeMapCap"></p>
+      <div class="map-mode-bar">
+        <div class="switch" id="routeMapModeSwitch" role="group" aria-label="地图版本切换">
+          <button data-map="schematic" aria-pressed="true">简示意图</button>
+          <button data-map="real" aria-pressed="false">高清官方导览图</button>
+        </div>
+        <span class="cap" id="routeMapTip">手绘示意，仅表示相对方位与顺序</span>
+      </div>
+      <div id="routeMapSchematicWrap">
+        <svg id="routeMap" class="heat-svg" viewBox="0 0 840 560" role="img" aria-label="推荐路线站点示意"></svg>
+        <div class="note" style="margin-top:14px"><b>方位提示</b>：地图为手绘示意，虚线表示推荐游览顺序，圆点内数字与左侧顺序图一致，旁注为点位名称；不作精确导航依据，请以园内导览牌为准。</div>
+      </div>
+      <div id="routeMapRealWrap" hidden>
+        <div id="routeRealMap" class="real-map"></div>
+        <div class="note" style="margin-top:14px"><b>官方导览图标注</b>：以趵突泉景区官方平面图作底，按路线顺序叠加编号站点与连线；可滚轮或按钮放大查看，切换左侧路线标签即同步更新。实际通行请以园内导览牌与现场管控为准。</div>
+      </div>
+    </section>
+  </div>
+</main>
+</script>
+<script type="text/plain" id="tpl-shuoming"><main class="wrap prose-page">
+  <div class="page-head">
+    <div class="eyebrow">伍 · 项目说明</div>
+    <h1>把一脉泉水，读成一部城史</h1>
+    <p class="lead">本项目以趵突泉为样本，尝试把园林空间、历代文献与当代游览数据放在同一套界面中彼此映照。内容为学习研究性质的资料整理，仅供非商业浏览。</p>
+  </div>
+
+  <section>
+    <h2>缘起与初衷</h2>
+    <p>济南因泉而生，「家家泉水，户户垂杨」是这座城市最真实的日常图景。趵突泉古称「泺」，公元前 694 年《春秋》已记「公会齐侯于泺」；北宋曾巩在《齐州二堂记》中把民间「趵突」之名写入文字；金《名泉碑》以来，它稳居济南七十二名泉之首。2011 年，「杭州西湖文化景观」列入世界遗产名录，而济南以趵突泉为代表的泉水2009年即被列入世界自然和文化双遗产预备名录——泉水不仅是风景，更是人与水长期共建的文化景观。</p>
+    <p>纸本志书与诗文总集卷帙浩繁，读者往往难以把「某首诗」与「某处泉、某座亭」对应起来。本网站试图把空间、文本与游览体验连接起来：行至何处，便读何处的故事；读罢诗文，又能看见它在地图上的位置。</p>
+  </section>
+
+  <section>
+    <h2>浏览指南</h2>
+    <h3>景区漫游</h3>
+    <p>将全园分为泺源泉芯、漱玉词韵、竹园艺苑、泺苑水街四个片区，按示意路线介绍十九处地点。地图可在「简示意图」与「高清官方导览图」之间自由切换：点击任意圆点、片区色块或右侧列表，即可查看对应实景照片与文字简介；高清导览图以景区官方平面图作底，标注十九处点位与片区路线，并支持缩放、拖拽与点击标注查看简介。支持通过网址锚点直达指定片区（如 <code>#zone=core</code>）或地点（如 <code>#site=baotu-quan</code>）。</p>
+    <h3>千载文脉</h3>
+    <p>按先秦、北魏、北宋、金、元、明、明末清初、清、近现代编年，收录历史记载与代表性诗词，可按朝代与类型（历史记载／诗词／帝王题咏）筛选。所有诗词均经<a href="https://sou-yun.cn/" target="_blank" rel="noopener">搜韵</a>检索核对，并附搜韵作品页链接，方便读者回到原文语境查证。</p>
+    <h3>热力一览</h3>
+    <p>可在页内切换「文化热力图」与「人流热力图」：前者由「千载文脉」的收录数据实时统计，呈现四大片区受文人墨客与历代帝王青睐的相对程度；后者结合公开客流报道给出平日／周末／节假日三档时段的人流密度示意。</p>
+    <h3>最佳路线</h3>
+    <p>把两类热力叠合后，按「文化价值高 × 人流较低、先游外围片区后抵主泉核心、减少折返」原则设计错峰深度线、经典首访线与亲子戏水线，逐站说明选取理由，并在简示意图与高清官方导览图两版视图中标出落点与顺序，可自由切换。</p>
+  </section>
+
+  <section>
+    <h2>资料从哪里来</h2>
+    <ul>
+      <li><b>景区与地名</b>：天下第一泉风景区官网（<a href="http://www.txdyq.cn/" target="_blank" rel="noopener">txdyq.cn</a>）「景区简介」「地质遗迹简介」「趵突泉服务指南」「趵突八景」等栏目；济南市文化和旅游局、济南文旅发展集团公开资料。</li>
+      <li><b>历史文献</b>：《春秋》鲁桓公十八年条、郦道元《水经注 · 济水》、曾巩《齐州二堂记》、于钦《齐乘》卷二转录金《名泉碑》、元好问《济南行记》、晏璧《七十二泉诗》、蒲松龄《趵突泉赋》、任弘远《趵突泉志》、刘鹗《老残游记》等，以及《济南泉水志》《趵突泉诗文全集》相关介绍。</li>
+      <li><b>诗词</b>：全部通过<a href="https://sou-yun.cn/" target="_blank" rel="noopener">搜韵</a>「诗词检索」查找并核对原文、作者与朝代，每条附作品编号链接；个别异文以搜韵所载为准，与通行选本略有出入处不作擅改。</li>
+      <li><b>客流报道</b>：济南市文化和旅游局与本地媒体公开报道（2024 年国庆、中秋假期，2025 年元宵花灯会等），用于定性判断人流分布。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>数据整理与研究方法</h2>
+    <h3>文化热力的计算口径</h3>
+    <p>将「千载文脉」中每条文献与诗词标注所属片区与人物类别，按「文人诗词 ×1 ＋ 帝王题咏 ×2.5 ＋ 史籍记载 ×1.5」加权后，以本页样本最大值为 100 归一。切换「综合／文人墨客／历代帝王」维度时，地图与条形图实时重算。据《趵突泉诗文全集》（2024），历代趵突泉古代诗共 1515 首、文四十余篇；本页仅收录经核对的 <b>72 条代表性条目</b>（搜韵「趵突泉」全文检索共 154 首，其余可通过「千载文脉」页的「更多」链接继续查询），因此热力指数反映的是<b>本页样本内的相对密度</b>，不是历代全量统计，也不宜作为学术计量结论。</p>
+    <h3>人流等级与路线设计</h3>
+    <p>景区未公开分片区逐时客流数据，故本页以 1—5 级定性示意：依据公开报道中的总客流、峰值管控措施（三股水主泉群单向循环与限流），结合各点位空间尺度与吸引力，给出平日／周末／节假日三档估计。最佳路线遵循「先游低密度外围片区、后抵主泉核心，减少折返」的原则，并结合开放时间、亲水体验与五龙潭联游设计。<b>该等级并非实时监测，出行请以景区现场公告为准。</b></p>
+    <h3>几处需要留意的史实分歧</h3>
+    <ul>
+      <li>「乾隆御封趵突泉为天下第一泉」流传极广，而乾隆十六年（1751）御制《玉泉山天下第一泉记》又以北京玉泉为「天下第一泉」；也有研究者据清沈廷芳《隐拙斋集》诗题认为乾隆十三年确曾敕名。本页并列史实与争议，不作定论。</li>
+      <li>「康熙三临趵突泉」等说法多见景区故事与媒体报道，正史明确记载者为康熙二十三年（1684）十月题「激湍」二字。</li>
+      <li>泉水成因有曾巩「南山伏流」说与蒲松龄「济水发自王屋」说，现代水文则归因于泰山北麓岩溶补给与市区北部岩浆岩阻水形成的上升泉；本页在文献中保留古人原说。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>视觉与素材</h2>
+    <p>配色取自泉城的雨过天青、荷花粉、杨柳青与胭脂红，呼应「天青」与「荷红」的泉水意象；简示意图为按相对方位手绘的示意平面图，不作精确导航依据，另提供基于趵突泉景区官方导览图的高清点位与路线标注版。所有史实与诗词均已对照公开来源核查。</p>
+    <div class="swatches">
+      <span class="swatch"><i style="background:#a3cdd2"></i>雨过天青</span>
+      <span class="swatch"><i style="background:#ebcfc6"></i>荷花粉</span>
+      <span class="swatch"><i style="background:#c2455a"></i>胭脂红</span>
+      <span class="swatch"><i style="background:#c3d9b3"></i>杨柳青</span>
+      <span class="swatch"><i style="background:#25404a"></i>远山黛</span>
+    </div>
+    <h3>图片主要来源</h3>
+    <table class="source-table">
+      <thead><tr><th>来源</th><th>涉及图片</th></tr></thead>
+      <tbody>
+        <tr><td>天下第一泉风景区官网 / 济南文旅发展集团</td><td>望鹤亭、泺苑亲水区、园林建筑等</td></tr>
+        <tr><td>大众网 · 海报新闻 / 齐鲁晚报 · 齐鲁壹点 / 舜网 / 凤凰网山东</td><td>趵突泉主泉、柳絮泉、泺苑水街、「五三」亭等</td></tr>
+        <tr><td>百度百科 / 美篇 / 搜狐 / 网易 / 澎湃新闻 / 携程等公开图文</td><td>观澜亭、李清照纪念堂、万竹园、沧园、白雪楼、龟石等</td></tr>
+        <tr><td>趵突泉景区官方导览牌（官方导览图实拍）</td><td>高清官方导览图底图（点位与路线标注在此基础上叠加）</td></tr>
+      </tbody>
+    </table>
+    <p class="note">图片用于非商业学习展示，版权归原摄影者及发布机构所有；部分图片带有原发布方水印，已予保留以标明出处，未作裁剪去水印处理。</p>
+  </section>
+
+  <section>
+    <h2>版权与使用说明</h2>
+    <p>本项目为个人非商业学习成果。历史文献与诗词版权归原作者、整理者与出版机构所有，搜韵为检索核对工具；景区照片版权归原摄影者及发布机构所有。引用文献与学术观点请以原书、原刊及景区官方发布为准。欢迎在注明出处的前提下交流学习，请勿将本站图片与整编内容用于商业用途。</p>
+  </section>
+</main>
+</script>
+<script type="text/plain" id="js-index">(() => {
+  const { ZONES, SITES } = window.DATA;
+  const NS = 'http://www.w3.org/2000/svg';
+  const $ = s => document.querySelector(s);
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const svg = (t, a = {}) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const zoneOf = id => ZONES.find(z => z.id === id);
+  const setHash = h => { try { history.replaceState(null, '', h); } catch (_) { location.hash = h; } };
+  const sitesOf = id => SITES.filter(s => s.zone === id);
+
+  let current = 'core', activePin = null;
+  const hash = decodeURIComponent(location.hash.slice(1));
+  if (hash.startsWith('zone=') && zoneOf(hash.slice(5))) current = hash.slice(5);
+
+  // 装饰性水脉与园路
+  const base = $('#mapBase');
+  const streams = [
+    'M 90 120 C 200 150, 250 110, 340 145 S 520 120, 660 155 S 760 210, 740 330',
+    'M 270 250 C 320 230, 380 290, 440 250 S 530 270, 620 260',
+    'M 120 390 C 240 370, 320 430, 450 400 S 640 440, 740 410'
+  ];
+  streams.forEach(d => base.append(svg('path', { d, fill:'none', stroke:'#a3cdd2', 'stroke-width':9, 'stroke-linecap':'round', opacity:'.55' })));
+  streams.forEach(d => base.append(svg('path', { d, fill:'none', stroke:'url(#waterPat)', 'stroke-width':9, 'stroke-linecap':'round' })));
+  ['M 120 500 L 120 90', 'M 360 90 L 360 500', 'M 600 90 L 600 500', 'M 60 355 L 780 355'].forEach(d =>
+    base.append(svg('path', { d, fill:'none', stroke:'#fff', 'stroke-width':3, opacity:'.75', 'stroke-dasharray':'2 6' })));
+  [['北门', 360, 78], ['南门', 360, 522], ['东门', 795, 265]].forEach(([t, x, y]) => {
+    const n = svg('text', { x, y, 'text-anchor':'middle', 'font-size':11, fill:'#72868b' }); n.textContent = t; base.append(n);
+  });
+
+  // 片区色块与名称
+  const zLayer = $('#mapZones'), rLayer = $('#mapRoutes'), pLayer = $('#mapPins');
+  const zNodes = {}, pinNodes = {};
+  const zoneLabelPos = {
+    core: [350, 342], ciyun: [650, 342], garden: [180, 478], shuijie: [690, 112]
+  };
+  ZONES.forEach(z => {
+    const g = svg('g', { class:'map-zone', 'data-zone':z.id });
+    g.append(svg('path', { d:z.path, fill:z.color, 'fill-opacity':'.14', stroke:z.color, 'stroke-width':1.2, 'stroke-opacity':'.45' }));
+    const [lx, ly] = zoneLabelPos[z.id];
+    const t1 = svg('text', { x:lx, y:ly, class:'zone-label' }); t1.textContent = z.no + ' · ' + z.name;
+    g.append(t1);
+    g.addEventListener('click', () => { selectZone(z.id); setHash('#zone=' + z.id); });
+    zLayer.append(g); zNodes[z.id] = g;
+  });
+
+  // 片区路线（按地点顺序连线）
+  function drawRoutes() {
+    rLayer.replaceChildren();
+    ZONES.forEach(z => {
+      const list = sitesOf(z.id);
+      const d = list.map((s, i) => (i ? 'L' : 'M') + ' ' + s.x + ' ' + s.y).join(' ');
+      rLayer.append(svg('path', { d, class:'route-line', stroke:z.color, opacity: z.id === current ? '.95' : '.35' }));
+    });
+  }
+
+  // 地点圆点与标签
+  const BELOW_LABEL = ['李苦禅纪念馆', '白雪楼', '柳絮泉', '漱玉泉'];
+  const LEFT_LABEL = ['泺源堂'];
+  SITES.forEach(s => {
+    const z = zoneOf(s.zone);
+    const g = svg('g', { class:'pin-hit', 'data-site':s.id });
+    g.append(svg('circle', { cx:s.x, cy:s.y, r:13, fill:z.color, 'fill-opacity':'.15', stroke:z.color, 'stroke-width':1.6, class:'pin-circle' }));
+    g.append(svg('circle', { cx:s.x, cy:s.y, r:5, fill:z.color }));
+    const name = s.name.replace(' · ','');
+    let tx = s.x, ty = s.y + (s.y < 160 || BELOW_LABEL.includes(name) ? 28 : -20), anchor = 'middle';
+    if (LEFT_LABEL.includes(name)) { tx = s.x - 20; ty = s.y + 4; anchor = 'end'; }
+    const t = svg('text', { x:tx, y:ty, class:'pin-label', 'text-anchor':anchor }); t.textContent = name;
+    g.append(t);
+    g.addEventListener('click', e => { e.stopPropagation(); selectZone(s.zone); openSite(s.id); });
+    pLayer.append(g); pinNodes[s.id] = g;
+  });
+
+  // 片区快捷卡
+  const hero = $('#heroZones');
+  ZONES.forEach(z => {
+    const b = el('button', 'hero-zone');
+    b.style.setProperty('--c', z.color); b.dataset.zone = z.id;
+    b.append(el('em', '', z.no), el('div', '', ''));
+    const box = b.lastChild;
+    box.append(el('b', '', z.name), el('small', '', z.lead + ' · ' + sitesOf(z.id).length + ' 处'));
+    b.onclick = () => { selectZone(z.id); setHash('#zone=' + z.id); };
+    hero.append(b);
+  });
+
+  function realActive() {
+    const w = document.querySelector('#mapRealWrap');
+    return !!(w && !w.hidden && window.RealMap);
+  }
+
+  function selectZone(id) {
+    current = id;
+    if (activePin && pinNodes[activePin]) pinNodes[activePin].classList.remove('active');
+    activePin = null;
+    ZONES.forEach(z => {
+      zNodes[z.id].classList.toggle('active', z.id === id);
+      zNodes[z.id].querySelector('path').setAttribute('fill-opacity', z.id === id ? '.26' : '.12');
+      zNodes[z.id].querySelector('path').setAttribute('stroke-opacity', z.id === id ? '.9' : '.4');
+      hero.querySelector(`[data-zone="${z.id}"]`).classList.toggle('active', z.id === id);
+    });
+    drawRoutes();
+    renderPanel();
+    if (realActive()) {
+      const inst = window.RealMap.createSites('realMap');
+      if (inst && inst.focusZone) inst.focusZone(id);
+    }
+  }
+
+  function renderPanel() {
+    const z = zoneOf(current), list = sitesOf(current);
+    const panel = $('#zonePanel');
+    panel.replaceChildren();
+    panel.append(el('em', '', z.no + ' · ' + z.en));
+    const h = el('h3', '', z.name);
+    panel.append(h, el('div', 'sub', z.lead), el('p', 'desc', z.desc));
+    const ul = el('ul', 'site-list');
+    list.forEach((s, i) => {
+      const li = el('li'), b = el('button');
+      const img = el('img'); img.src = 'assets/img/' + s.img; img.alt = ''; img.loading = 'lazy';
+      const tx = el('div');
+      tx.append(el('b', '', (i + 1) + '. ' + s.name), el('small', '', s.tag));
+      b.append(img, tx);
+      b.onclick = () => openSite(s.id);
+      li.append(b); ul.append(li);
+    });
+    panel.append(ul);
+  }
+
+  const dlg = $('#siteDlg');
+  function openSite(id) {
+    if (activePin && pinNodes[activePin]) pinNodes[activePin].classList.remove('active');
+    activePin = id;
+    if (pinNodes[id]) pinNodes[id].classList.add('active');
+    const s = SITES.find(x => x.id === id), z = zoneOf(s.zone);
+    $('#dlgImg').src = 'assets/img/' + s.img;
+    $('#dlgImg').alt = s.name + '实景';
+    $('#dlgZone').textContent = z.no + ' · ' + z.name;
+    $('#dlgTitle').textContent = s.name;
+    $('#dlgTag').innerHTML = '<span class="pill">' + s.tag + '</span>';
+    $('#dlgDesc').textContent = s.desc;
+    $('#dlgNote').textContent = s.note;
+    if (!dlg.open) dlg.showModal();
+    setHash('#site=' + id);
+  }
+  $('#dlgClose').onclick = () => dlg.close();
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('close', () => setHash('#zone=' + current));
+
+  window.RoamAPI = { current: () => current, selectZone, openSite };
+
+  selectZone(current);
+  if (hash.startsWith('site=')) {
+    const s = SITES.find(x => x.id === hash.slice(5));
+    if (s) { selectZone(s.zone); openSite(s.id); }
+  }
+})();
+</script>
+<script type="text/plain" id="js-wenyue">(() => {
+  const { CHRONICLE, kindLabel } = window.DATA;
+  const $ = s => document.querySelector(s);
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const ERAS = ['全部', '先秦', '北魏', '北宋', '金', '元', '明', '明末清初', '清', '近现代'];
+  const KINDS = ['全部', '历史记载', '诗词', '帝王题咏'];
+  const ERA_DY = { '先秦':1, '北魏':5, '北宋':8, '金':11, '元':11, '明':12, '明末清初':13, '清':13, '近现代':14 };
+  const SY_SEARCH = (key, dy = 0) =>
+    'https://sou-yun.cn/QueryPoem.aspx?key=' + encodeURIComponent(key) +
+    '&au=&dy=' + dy + '&pt=All&sic=0&sc=0&pm=False&smo=False';
+  let era = '全部', kind = '全部';
+
+  $('#statTotal').textContent = `收录 ${CHRONICLE.length} 条文献与诗词`;
+  if ($('#statMore')) $('#statMore').textContent = CHRONICLE.length;
+  $('#statPoem').textContent = `诗词 ${CHRONICLE.filter(d => d.kind === 'poem').length} 首`;
+  $('#statImperial').textContent = `帝王题咏 ${CHRONICLE.filter(d => d.kind === 'imperial').length} 首`;
+
+  const kindBar = $('#kindFilters');
+  KINDS.forEach(k => {
+    const b = el('button', 'chip', k);
+    b.setAttribute('aria-pressed', String(k === kind));
+    b.onclick = () => { kind = k; [...kindBar.querySelectorAll('button')].forEach(x => x.setAttribute('aria-pressed', String(x.textContent === k))); render(); };
+    kindBar.append(b);
+  });
+  const eraBar = $('#eraNav');
+  ERAS.forEach(e => {
+    const b = el('button', '', e);
+    b.setAttribute('aria-pressed', String(e === era));
+    b.onclick = () => { era = e; [...eraBar.querySelectorAll('button')].forEach(x => x.setAttribute('aria-pressed', String(x.textContent === e))); render(); };
+    eraBar.append(b);
+  });
+
+  const pillClass = { record:'pill green', poem:'pill blue', imperial:'' };
+  function docCard(d) {
+    const c = el('article', 'card doc');
+    const top = el('div', 'doc-top');
+    top.append(el('span', 'who', d.figure), el('span', pillClass[d.kind], kindLabel[d.kind]));
+    c.append(top, el('h3', '', d.title));
+    c.append(el('div', '', ''));
+    const body = d.kind === 'record'
+      ? el('p', 'prose', d.text)
+      : el('div', 'verse', d.text);
+    c.append(body);
+    if (d.note) c.append(el('p', 'prose', '按：' + d.note));
+    const src = el('div', 'src');
+    src.append(el('span', '', d.year + ' · ' + d.src));
+    if (d.sy) {
+      const a = el('a', '', '搜韵原文 ↗');
+      a.href = 'https://sou-yun.cn/Query.aspx?type=poem1&id=' + d.sy;
+      a.target = '_blank'; a.rel = 'noopener';
+      src.append(a);
+    }
+    c.append(src);
+    return c;
+  }
+
+  function render() {
+    const box = $('#chronicle');
+    box.replaceChildren();
+    const list = CHRONICLE.filter(d => (era === '全部' || d.era === era) && (kind === '全部' || kindLabel[d.kind] === kind));
+    let count = 0;
+    ERAS.filter(e => e !== '全部').forEach(e => {
+      const items = list.filter(d => d.era === e);
+      if (!items.length) return;
+      count += items.length;
+      const block = el('section', 'era-block');
+      const head = el('div', 'era-head');
+      head.append(el('b', '', e), el('div', 'bar'), el('small', '', items.length + ' 条'));
+      const more = el('a', 'era-more', '更多' + e + '题咏 ↗');
+      more.href = SY_SEARCH('趵突泉', ERA_DY[e] || 0);
+      more.target = '_blank'; more.rel = 'noopener';
+      head.append(more);
+      block.append(head);
+      const grid = el('div', 'doc-grid');
+      items.forEach(d => grid.append(docCard(d)));
+      block.append(grid);
+      box.append(block);
+    });
+    if (!count) box.append(el('p', 'note', '当前筛选条件下暂无条目，请切换朝代或类型。'));
+  }
+  render();
+})();
+</script>
+<script type="text/plain" id="js-wenhua">(() => {
+  const { ZONES, CHRONICLE } = window.DATA;
+  const $ = s => document.querySelector(s);
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = (t, a = {}) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const RAMP = ['#e7f0ee','#c5e2df','#8fc5c9','#e0a4a3','#c2455a','#8f2438'];
+  const color = t => RAMP[Math.min(5, Math.floor(Math.max(0, t) * 5.999))];
+
+  const PEOPLE = {
+    core: { literati:'曾巩 · 晁补之 · 元好问 · 胡祇遹 · 王恽 · 赵孟頫 · 张养浩 · 晏璧 · 王守仁 · 王士禛 · 蒲松龄 · 施闰章 · 田雯 · 蒋士铨 · 何绍基 · 魏源 · 刘鹗', imperial:'鲁桓公 · 齐襄公 · 康熙帝 · 雍正帝 · 乾隆帝' },
+    ciyun: { literati:'李清照 · 郑潜 · 郭沫若（纪念堂题匾）', imperial:'—（李清照纪念堂为现代纪念建筑，无帝王题咏）' },
+    garden: { literati:'宋褧 · 李攀龙 · 王苹 · 施闰章 · 翁方纲 · 李苦禅 · 王雪涛', imperial:'—' },
+    shuijie: { literati:'石韫玉 · 郑孝胥 · 郭沫若 · 武中奇 · 蒋维崧', imperial:'—' }
+  };
+  const ZONE_LABEL = { core:[350,265], ciyun:[650,265], garden:[420,460], shuijie:[420,142] };
+  const DATA = {};
+  ZONES.forEach(z => {
+    const items = CHRONICLE.filter(d => d.zone === z.id);
+    DATA[z.id] = {
+      poem: items.filter(d => d.kind === 'poem').length,
+      imperial: items.filter(d => d.kind === 'imperial').length,
+      record: items.filter(d => d.kind === 'record').length,
+      all: items.length
+    };
+  });
+  const maxAll = Math.max(...ZONES.map(z => DATA[z.id].poem + DATA[z.id].imperial * 2.5 + DATA[z.id].record * 1.5));
+  const maxPoem = Math.max(1, ...ZONES.map(z => DATA[z.id].poem));
+  const maxImp = Math.max(1, ...ZONES.map(z => DATA[z.id].imperial));
+
+  let mode = 'all';
+  const norm = id => {
+    const d = DATA[id];
+    if (mode === 'literati') return d.poem / maxPoem;
+    if (mode === 'imperial') return d.imperial / maxImp;
+    return (d.poem + d.imperial * 2.5 + d.record * 1.5) / maxAll;
+  };
+  const countOf = id => mode === 'literati' ? DATA[id].poem : mode === 'imperial' ? DATA[id].imperial : DATA[id].all;
+
+  $('#docN').textContent = CHRONICLE.length;
+  $('#docN2').textContent = CHRONICLE.length;
+
+  const modes = { all:'综合热力（文人 1× + 帝王 2.5× + 史籍 1.5×）', literati:'文人墨客题咏（诗词条数）', imperial:'历代帝王题咏（御制诗与御题）' };
+  const sw = $('#modeSwitch');
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => {
+    mode = b.dataset.mode;
+    sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    render();
+  });
+
+  function render() {
+    $('#mapCap').textContent = modes[mode];
+    // 统计卡
+    const totalPoem = ZONES.reduce((n, z) => n + DATA[z.id].poem, 0);
+    const totalImp = ZONES.reduce((n, z) => n + DATA[z.id].imperial, 0);
+    const totalRec = ZONES.reduce((n, z) => n + DATA[z.id].record, 0);
+    const stats = $('#miniStats'); stats.replaceChildren();
+    [['收录诗词', totalPoem], ['帝王题咏', totalImp], ['史籍记载', totalRec]].forEach(([label, v]) => {
+      const d = el('div', 'card stat'); d.append(el('b', '', v), el('small', '', label)); stats.append(d);
+    });
+
+    // 热力地图
+    const map = $('#heatMap'); map.replaceChildren();
+    ZONES.forEach(z => {
+      const t = norm(z.id);
+      const dark = t > .52;
+      const fg = dark ? '#fff' : '#25404a';
+      const sub = dark ? 'rgba(255,255,255,.88)' : '#4b6369';
+      const g = svg('g', { style:'cursor:pointer' });
+      g.append(svg('path', { d:z.path, fill:color(t), 'fill-opacity':'.82', stroke:'#25404a', 'stroke-width':1.1, 'stroke-opacity':'.35' }));
+      const [x, y] = ZONE_LABEL[z.id];
+      const n1 = svg('text', { x, y:y - 8, 'text-anchor':'middle', 'font-size':15, 'font-weight':600, fill:fg });
+      n1.textContent = z.name;
+      const n2 = svg('text', { x, y:y + 18, 'text-anchor':'middle', 'font-size':22, 'font-weight':600, fill:fg });
+      n2.textContent = Math.round(t * 100);
+      const n3 = svg('text', { x, y:y + 38, 'text-anchor':'middle', 'font-size':11, fill:sub });
+      n3.textContent = countOf(z.id) + ' 条 · 指数 ' + Math.round(t * 100);
+      g.append(n1, n2, n3);
+      g.addEventListener('click', () => location.href = 'index.html#zone=' + z.id);
+      map.append(g);
+    });
+    const tip = svg('text', { x:420, y:34, 'text-anchor':'middle', 'font-size':12, fill:'#72868b' });
+    tip.textContent = '↑ 北门   ·   示意分区，点击片区查看景点';
+    map.append(tip);
+
+    // 条形对比
+    const bars = $('#bars'); bars.replaceChildren();
+    ZONES.forEach(z => {
+      const d = DATA[z.id], row = el('div', 'bar-row');
+      const top = el('div', 'row-top');
+      top.append(el('b', '', z.name), el('span', '', `诗 ${d.poem} · 帝王 ${d.imperial} · 记载 ${d.record}`));
+      const track = el('div', 'bar-track'), fill = el('div', 'bar-fill');
+      const t = norm(z.id);
+      fill.style.width = Math.max(2, Math.round(t * 100)) + '%';
+      fill.style.background = color(t);
+      track.append(fill); row.append(top, track); bars.append(row);
+    });
+
+    // 代表名人
+    const people = $('#people'); people.replaceChildren();
+    ZONES.forEach(z => {
+      const h = el('h3', '', z.name); h.style.marginTop = '14px';
+      const list = el('div', 'people-list');
+      const p = PEOPLE[z.id];
+      if (mode === 'imperial') list.append(el('span', '', p.imperial));
+      else if (mode === 'literati') list.append(el('span', '', p.literati));
+      else { list.append(el('span', '', '帝王：' + p.imperial), el('span', '', '文人：' + p.literati)); }
+      people.append(h, list);
+    });
+
+    // 明细表
+    const tb = $('#matrix');
+    tb.innerHTML = '<thead><tr><th>片区</th><th>主要景点</th><th>诗词</th><th>帝王题咏</th><th>史籍记载</th><th>综合指数</th></tr></thead>';
+    const tbody = el('tbody');
+    ZONES.forEach(z => {
+      const d = DATA[z.id], idx = Math.round((d.poem + d.imperial * 2.5 + d.record * 1.5) / maxAll * 100);
+      const tr = el('tr');
+      const a = el('a', '', z.name); a.href = 'index.html#zone=' + z.id; a.style.color = 'var(--red-dark)';
+      const td0 = el('td'); td0.append(a);
+      const names = window.DATA.SITES.filter(s => s.zone === z.id).map(s => s.name).join('、');
+      [td0, el('td', '', names), el('td', '', d.poem), el('td', '', d.imperial), el('td', '', d.record)].forEach(td => tr.append(td));
+      const td = el('td'); td.innerHTML = `<b style="color:${color(idx / 100)}">${idx}</b>`;
+      tr.append(td); tbody.append(tr);
+    });
+    tb.append(tbody);
+  }
+  render();
+})();
+
+(() => {
+  const { ZONES, SITES, FLOW, BEST_ROUTES } = window.DATA;
+  const $ = s => document.querySelector(s);
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = (t, a = {}) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const RAMP = ['#e7f0ee','#c5e2df','#f0dfb8','#e5b48f','#d9776b','#a82e3e'];
+  const flowColor = v => RAMP[Math.min(5, Math.max(0, v - 1))];
+  const ZONE_LABEL = { core:[350,265], ciyun:[650,265], garden:[420,460], shuijie:[420,142] };
+
+  /* ---------- 人流热力（热力一览页） ---------- */
+  if ($('#timeSwitch')) {
+    let timeKey = 'weekday';
+    const sw = $('#timeSwitch');
+    Object.entries(FLOW.byTime).forEach(([k, v]) => {
+      const b = el('button', '', v.label);
+      b.setAttribute('aria-pressed', String(k === timeKey));
+      b.onclick = () => {
+        timeKey = k;
+        sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        renderFlow();
+      };
+      sw.append(b);
+    });
+    const basis = $('#basisList');
+    FLOW.basis.forEach(t => basis.append(el('li', '', t)));
+
+    function renderFlow() {
+      const t = FLOW.byTime[timeKey];
+      $('#timeNote').textContent = t.label + '：' + t.note;
+      const map = $('#flowMap'); map.replaceChildren();
+      ZONES.forEach(z => {
+        const v = t.values[z.id];
+        const dark = v >= 4;
+        const fg = dark ? '#fff' : '#25404a';
+        const sub = dark ? 'rgba(255,255,255,.88)' : '#4b6369';
+        map.append(svg('path', { d:z.path, fill:flowColor(v), 'fill-opacity':'.82', stroke:'#25404a', 'stroke-width':1.1, 'stroke-opacity':'.35' }));
+        const [x, y] = ZONE_LABEL[z.id];
+        const n1 = svg('text', { x, y:y - 8, 'text-anchor':'middle', 'font-size':15, 'font-weight':600, fill:fg }); n1.textContent = z.name;
+        const n2 = svg('text', { x, y:y + 18, 'text-anchor':'middle', 'font-size':24, 'font-weight':600, fill:fg }); n2.textContent = v + ' 级';
+        const n3 = svg('text', { x, y:y + 38, 'text-anchor':'middle', 'font-size':11, fill:sub }); n3.textContent = FLOW.levels[v - 1];
+        map.append(n1, n2, n3);
+      });
+      const tip = svg('text', { x:420, y:34, 'text-anchor':'middle', 'font-size':12, fill:'#72868b' });
+      tip.textContent = '↑ 北门   ·   人流等级为定性示意，非实时监测';
+      map.append(tip);
+
+      const bars = $('#flowBars'); bars.replaceChildren();
+      ZONES.forEach(z => {
+        const v = t.values[z.id], row = el('div', 'bar-row'), top = el('div', 'row-top');
+        top.append(el('b', '', z.name), el('span', '', v + ' 级 · ' + FLOW.levels[v - 1]));
+        const track = el('div', 'bar-track'), fill = el('div', 'bar-fill');
+        fill.style.width = v * 20 + '%'; fill.style.background = flowColor(v);
+        track.append(fill); row.append(top, track); bars.append(row);
+      });
+    }
+    renderFlow();
+  }
+
+  /* ---------- 路线决策依据小表（最佳路线页） ---------- */
+  if ($('#flowMiniTable')) {
+    const tb = $('#flowMiniTable');
+    const head = '<thead><tr><th>片区</th><th>平日</th><th>周末</th><th>节假日</th><th>路线策略</th></tr></thead>';
+    tb.innerHTML = head;
+    const body = el('tbody');
+    const STRATEGY = {
+      core: '文化浓度最高，客流也最高；错峰抵近、单向循环，不反复折返',
+      ciyun: '文脉密度次高，午前光线柔和，适合作为进入主泉前的铺垫',
+      garden: '院落幽深、密度常年较低，用作避峰开场与休整',
+      shuijie: '亲水开阔、临北门，适合作为收束与离园动线'
+    };
+    ZONES.forEach(z => {
+      const tr = el('tr');
+      const td0 = el('td');
+      const a = el('a', '', z.name); a.href = 'index.html#zone=' + z.id; a.style.color = 'var(--red-dark)';
+      td0.append(a);
+      tr.append(td0);
+      ['weekday', 'weekend', 'holiday'].forEach(k => {
+        const v = FLOW.byTime[k].values[z.id];
+        const td = el('td');
+        const pill = el('span', 'flow-badge', v + ' 级 · ' + FLOW.levels[v - 1]);
+        pill.style.background = flowColor(v);
+        td.append(pill);
+        tr.append(td);
+      });
+      tr.append(el('td', '', STRATEGY[z.id]));
+      body.append(tr);
+    });
+    tb.append(body);
+  }
+
+  /* ---------- 最佳路线（最佳路线页） ---------- */
+  if ($('#routeTabs')) {
+    let routeId = 'avoid';
+    const tabs = $('#routeTabs');
+    BEST_ROUTES.forEach(r => {
+      const b = el('button', 'chip', r.badge + ' · ' + r.name);
+      b.setAttribute('aria-pressed', String(r.id === routeId));
+      b.onclick = () => {
+        routeId = r.id;
+        tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        renderRoute();
+      };
+      tabs.append(b);
+    });
+
+    // 站点名 → 地图坐标
+    function locate(name) {
+      if (name.includes('南门')) return [360, 522];
+      if (name.includes('北门')) return [360, 78];
+      if (name.includes('东门')) return [795, 265];
+      const exact = SITES.find(s => name.includes(s.name) || s.name.includes(name));
+      if (exact) return [exact.x, exact.y];
+      const keys = ['趵突泉','观澜亭','泺源堂','双御碑','望鹤亭','李清照','漱玉泉','柳絮泉','金线泉','万竹园','李苦禅','沧园','白雪楼','尚志堂','泺苑','清泉石上流','龟石','五三'];
+      const k = keys.find(x => name.includes(x));
+      const s = k && SITES.find(x => x.name.includes(k));
+      return s ? [s.x, s.y] : null;
+    }
+
+    function renderRoute() {
+      const r = BEST_ROUTES.find(x => x.id === routeId), card = $('#routeCard');
+      card.replaceChildren();
+      const h = el('h3', '', r.name);
+      h.append(el('span', 'pill' + (r.id === 'avoid' ? '' : r.id === 'classic' ? ' blue' : ' ochre'), r.badge));
+      card.append(h, el('div', 'sub', r.subtitle), el('div', 'logic', r.logic));
+      const meta = el('div', 'meta');
+      meta.append(el('span', '', '预计游览：' + r.time), el('span', '', r.stops.length + ' 站'));
+      card.append(meta);
+      const ol = el('ol', 'timeline');
+      r.stops.forEach(s => {
+        const li = el('li'); li.style.setProperty('--c', r.color);
+        li.append(el('b', '', s.name), el('small', '', s.why));
+        ol.append(li);
+      });
+      card.append(ol);
+
+      $('#routeMapCap').textContent = r.name + ' · ' + r.time;
+      const map = $('#routeMap'); map.replaceChildren();
+      ZONES.forEach(z => map.append(svg('path', { d:z.path, fill:z.color, 'fill-opacity':'.1', stroke:z.color, 'stroke-width':1, 'stroke-opacity':'.5' })));
+      const pts = r.stops.map(s => ({ p:locate(s.name), name:s.name })).filter(x => x.p);
+      const d = pts.map((x, i) => (i ? 'L' : 'M') + ' ' + x.p[0] + ' ' + x.p[1]).join(' ');
+      map.append(svg('path', { d, fill:'none', stroke:r.color, 'stroke-width':3, 'stroke-dasharray':'7 5', 'stroke-linecap':'round' }));
+
+      // 短名与避让布局，保证密集核心区的点位名称互不遮挡
+      const SHORT_KEYS = ['李清照纪念堂','万竹园','白雪楼','观澜亭','趵突泉','泺源堂','双御碑','望鹤亭','金线泉','漱玉泉','柳絮泉','清泉石上流','泺苑水街','五三','龟石','南门','北门','东门','沧园'];
+      const shortOf = name => {
+        if (name.includes('南门')) return '南门';
+        if (name.includes('北门')) return '北门';
+        if (name.includes('东门')) return '东门';
+        if (name.includes('李清照')) return '李清照纪念堂';
+        if (name.includes('五三')) return '五三纪念园';
+        if (name.includes('清泉石上流')) return '清泉石上流';
+        const k = SHORT_KEYS.find(x => name.includes(x));
+        return k || name.split(/[·→]/)[0].trim();
+      };
+      const CAND = [
+        [0,-24,'middle'], [0,36,'middle'], [24,5,'start'], [-24,5,'end'],
+        [19,-21,'start'], [-19,-21,'end'], [19,29,'start'], [-19,29,'end'],
+        [0,-44,'middle'], [0,54,'middle']
+      ];
+      const hit = (a, b) => !(a[2] < b[0] || a[0] > b[2] || a[3] < b[1] || a[1] > b[3]);
+      const obstacles = pts.map(x => [x.p[0]-18, x.p[1]-18, x.p[0]+18, x.p[1]+18]);
+      pts.forEach((x, i) => {
+        const [px, py] = x.p, label = shortOf(x.name);
+        const w = label.length * 15 + 6;
+        let best = null, bestScore = Infinity;
+        for (const [dx, dy, anchor] of CAND) {
+          const tx = px + dx, ty = py + dy;
+          const l = anchor === 'middle' ? tx - w/2 : anchor === 'start' ? tx : tx - w;
+          const box = [l - 2, ty - 15, l + w + 2, ty + 5];
+          let score = obstacles.filter(o => hit(box, o)).length;
+          if (box[0] < 6 || box[2] > 834 || box[1] < 46 || box[3] > 554) score += 10;
+          if (score < bestScore) { bestScore = score; best = { tx, ty, anchor, box }; }
+          if (score === 0) break;
+        }
+        obstacles.push(best.box);
+        map.append(svg('circle', { cx:px, cy:py, r:15, fill:'#fff', stroke:r.color, 'stroke-width':2.8 }));
+        const n = svg('text', { x:px, y:py + 6, 'text-anchor':'middle', 'font-size':17, 'font-weight':700, fill:r.color });
+        n.textContent = i + 1;
+        const t = svg('text', { x:best.tx, y:best.ty, 'text-anchor':best.anchor, 'font-size':15, 'font-weight':600,
+          fill:'#25404a', stroke:'#fbfaf6', 'stroke-width':4.2, 'stroke-linejoin':'round', 'paint-order':'stroke' });
+        t.textContent = label;
+        map.append(n, t);
+      });
+
+      const rw = document.querySelector('#routeMapRealWrap');
+      if (rw && !rw.hidden && window.RealMap) {
+        const inst = RealMap.createRoute('routeRealMap');
+        if (inst) inst.setRoute(r);
+      }
+    }
+    renderRoute();
+    window.RouteAPI = { current: () => routeId, getRoute: () => BEST_ROUTES.find(x => x.id === routeId), setRoute: renderRoute };
+  }
+})();
+</script>
+<script type="text/plain" id="js-renliu">(() => {
+  const { ZONES, SITES, FLOW, BEST_ROUTES } = window.DATA;
+  const $ = s => document.querySelector(s);
+  const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+  const NS = 'http://www.w3.org/2000/svg';
+  const svg = (t, a = {}) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const RAMP = ['#e7f0ee','#c5e2df','#f0dfb8','#e5b48f','#d9776b','#a82e3e'];
+  const flowColor = v => RAMP[Math.min(5, Math.max(0, v - 1))];
+  const ZONE_LABEL = { core:[350,265], ciyun:[650,265], garden:[420,460], shuijie:[420,142] };
+
+  /* ---------- 人流热力（热力一览页） ---------- */
+  if ($('#timeSwitch')) {
+    let timeKey = 'weekday';
+    const sw = $('#timeSwitch');
+    Object.entries(FLOW.byTime).forEach(([k, v]) => {
+      const b = el('button', '', v.label);
+      b.setAttribute('aria-pressed', String(k === timeKey));
+      b.onclick = () => {
+        timeKey = k;
+        sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        renderFlow();
+      };
+      sw.append(b);
+    });
+    const basis = $('#basisList');
+    FLOW.basis.forEach(t => basis.append(el('li', '', t)));
+
+    function renderFlow() {
+      const t = FLOW.byTime[timeKey];
+      $('#timeNote').textContent = t.label + '：' + t.note;
+      const map = $('#flowMap'); map.replaceChildren();
+      ZONES.forEach(z => {
+        const v = t.values[z.id];
+        const dark = v >= 4;
+        const fg = dark ? '#fff' : '#25404a';
+        const sub = dark ? 'rgba(255,255,255,.88)' : '#4b6369';
+        map.append(svg('path', { d:z.path, fill:flowColor(v), 'fill-opacity':'.82', stroke:'#25404a', 'stroke-width':1.1, 'stroke-opacity':'.35' }));
+        const [x, y] = ZONE_LABEL[z.id];
+        const n1 = svg('text', { x, y:y - 8, 'text-anchor':'middle', 'font-size':15, 'font-weight':600, fill:fg }); n1.textContent = z.name;
+        const n2 = svg('text', { x, y:y + 18, 'text-anchor':'middle', 'font-size':24, 'font-weight':600, fill:fg }); n2.textContent = v + ' 级';
+        const n3 = svg('text', { x, y:y + 38, 'text-anchor':'middle', 'font-size':11, fill:sub }); n3.textContent = FLOW.levels[v - 1];
+        map.append(n1, n2, n3);
+      });
+      const tip = svg('text', { x:420, y:34, 'text-anchor':'middle', 'font-size':12, fill:'#72868b' });
+      tip.textContent = '↑ 北门   ·   人流等级为定性示意，非实时监测';
+      map.append(tip);
+
+      const bars = $('#flowBars'); bars.replaceChildren();
+      ZONES.forEach(z => {
+        const v = t.values[z.id], row = el('div', 'bar-row'), top = el('div', 'row-top');
+        top.append(el('b', '', z.name), el('span', '', v + ' 级 · ' + FLOW.levels[v - 1]));
+        const track = el('div', 'bar-track'), fill = el('div', 'bar-fill');
+        fill.style.width = v * 20 + '%'; fill.style.background = flowColor(v);
+        track.append(fill); row.append(top, track); bars.append(row);
+      });
+    }
+    renderFlow();
+  }
+
+  /* ---------- 路线决策依据小表（最佳路线页） ---------- */
+  if ($('#flowMiniTable')) {
+    const tb = $('#flowMiniTable');
+    const head = '<thead><tr><th>片区</th><th>平日</th><th>周末</th><th>节假日</th><th>路线策略</th></tr></thead>';
+    tb.innerHTML = head;
+    const body = el('tbody');
+    const STRATEGY = {
+      core: '文化浓度最高，客流也最高；错峰抵近、单向循环，不反复折返',
+      ciyun: '文脉密度次高，午前光线柔和，适合作为进入主泉前的铺垫',
+      garden: '院落幽深、密度常年较低，用作避峰开场与休整',
+      shuijie: '亲水开阔、临北门，适合作为收束与离园动线'
+    };
+    ZONES.forEach(z => {
+      const tr = el('tr');
+      const td0 = el('td');
+      const a = el('a', '', z.name); a.href = 'index.html#zone=' + z.id; a.style.color = 'var(--red-dark)';
+      td0.append(a);
+      tr.append(td0);
+      ['weekday', 'weekend', 'holiday'].forEach(k => {
+        const v = FLOW.byTime[k].values[z.id];
+        const td = el('td');
+        const pill = el('span', 'flow-badge', v + ' 级 · ' + FLOW.levels[v - 1]);
+        pill.style.background = flowColor(v);
+        td.append(pill);
+        tr.append(td);
+      });
+      tr.append(el('td', '', STRATEGY[z.id]));
+      body.append(tr);
+    });
+    tb.append(body);
+  }
+
+  /* ---------- 最佳路线（最佳路线页） ---------- */
+  if ($('#routeTabs')) {
+    let routeId = 'avoid';
+    const tabs = $('#routeTabs');
+    BEST_ROUTES.forEach(r => {
+      const b = el('button', 'chip', r.badge + ' · ' + r.name);
+      b.setAttribute('aria-pressed', String(r.id === routeId));
+      b.onclick = () => {
+        routeId = r.id;
+        tabs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        renderRoute();
+      };
+      tabs.append(b);
+    });
+
+    // 站点名 → 地图坐标
+    function locate(name) {
+      if (name.includes('南门')) return [360, 522];
+      if (name.includes('北门')) return [360, 78];
+      if (name.includes('东门')) return [795, 265];
+      const exact = SITES.find(s => name.includes(s.name) || s.name.includes(name));
+      if (exact) return [exact.x, exact.y];
+      const keys = ['趵突泉','观澜亭','泺源堂','双御碑','望鹤亭','李清照','漱玉泉','柳絮泉','金线泉','万竹园','李苦禅','沧园','白雪楼','尚志堂','泺苑','清泉石上流','龟石','五三'];
+      const k = keys.find(x => name.includes(x));
+      const s = k && SITES.find(x => x.name.includes(k));
+      return s ? [s.x, s.y] : null;
+    }
+
+    function renderRoute() {
+      const r = BEST_ROUTES.find(x => x.id === routeId), card = $('#routeCard');
+      card.replaceChildren();
+      const h = el('h3', '', r.name);
+      h.append(el('span', 'pill' + (r.id === 'avoid' ? '' : r.id === 'classic' ? ' blue' : ' ochre'), r.badge));
+      card.append(h, el('div', 'sub', r.subtitle), el('div', 'logic', r.logic));
+      const meta = el('div', 'meta');
+      meta.append(el('span', '', '预计游览：' + r.time), el('span', '', r.stops.length + ' 站'));
+      card.append(meta);
+      const ol = el('ol', 'timeline');
+      r.stops.forEach(s => {
+        const li = el('li'); li.style.setProperty('--c', r.color);
+        li.append(el('b', '', s.name), el('small', '', s.why));
+        ol.append(li);
+      });
+      card.append(ol);
+
+      $('#routeMapCap').textContent = r.name + ' · ' + r.time;
+      const map = $('#routeMap'); map.replaceChildren();
+      ZONES.forEach(z => map.append(svg('path', { d:z.path, fill:z.color, 'fill-opacity':'.1', stroke:z.color, 'stroke-width':1, 'stroke-opacity':'.5' })));
+      const pts = r.stops.map(s => ({ p:locate(s.name), name:s.name })).filter(x => x.p);
+      const d = pts.map((x, i) => (i ? 'L' : 'M') + ' ' + x.p[0] + ' ' + x.p[1]).join(' ');
+      map.append(svg('path', { d, fill:'none', stroke:r.color, 'stroke-width':3, 'stroke-dasharray':'7 5', 'stroke-linecap':'round' }));
+
+      // 短名与避让布局，保证密集核心区的点位名称互不遮挡
+      const SHORT_KEYS = ['李清照纪念堂','万竹园','白雪楼','观澜亭','趵突泉','泺源堂','双御碑','望鹤亭','金线泉','漱玉泉','柳絮泉','清泉石上流','泺苑水街','五三','龟石','南门','北门','东门','沧园'];
+      const shortOf = name => {
+        if (name.includes('南门')) return '南门';
+        if (name.includes('北门')) return '北门';
+        if (name.includes('东门')) return '东门';
+        if (name.includes('李清照')) return '李清照纪念堂';
+        if (name.includes('五三')) return '五三纪念园';
+        if (name.includes('清泉石上流')) return '清泉石上流';
+        const k = SHORT_KEYS.find(x => name.includes(x));
+        return k || name.split(/[·→]/)[0].trim();
+      };
+      const CAND = [
+        [0,-24,'middle'], [0,36,'middle'], [24,5,'start'], [-24,5,'end'],
+        [19,-21,'start'], [-19,-21,'end'], [19,29,'start'], [-19,29,'end'],
+        [0,-44,'middle'], [0,54,'middle']
+      ];
+      const hit = (a, b) => !(a[2] < b[0] || a[0] > b[2] || a[3] < b[1] || a[1] > b[3]);
+      const obstacles = pts.map(x => [x.p[0]-18, x.p[1]-18, x.p[0]+18, x.p[1]+18]);
+      pts.forEach((x, i) => {
+        const [px, py] = x.p, label = shortOf(x.name);
+        const w = label.length * 15 + 6;
+        let best = null, bestScore = Infinity;
+        for (const [dx, dy, anchor] of CAND) {
+          const tx = px + dx, ty = py + dy;
+          const l = anchor === 'middle' ? tx - w/2 : anchor === 'start' ? tx : tx - w;
+          const box = [l - 2, ty - 15, l + w + 2, ty + 5];
+          let score = obstacles.filter(o => hit(box, o)).length;
+          if (box[0] < 6 || box[2] > 834 || box[1] < 46 || box[3] > 554) score += 10;
+          if (score < bestScore) { bestScore = score; best = { tx, ty, anchor, box }; }
+          if (score === 0) break;
+        }
+        obstacles.push(best.box);
+        map.append(svg('circle', { cx:px, cy:py, r:15, fill:'#fff', stroke:r.color, 'stroke-width':2.8 }));
+        const n = svg('text', { x:px, y:py + 6, 'text-anchor':'middle', 'font-size':17, 'font-weight':700, fill:r.color });
+        n.textContent = i + 1;
+        const t = svg('text', { x:best.tx, y:best.ty, 'text-anchor':best.anchor, 'font-size':15, 'font-weight':600,
+          fill:'#25404a', stroke:'#fbfaf6', 'stroke-width':4.2, 'stroke-linejoin':'round', 'paint-order':'stroke' });
+        t.textContent = label;
+        map.append(n, t);
+      });
+
+      const rw = document.querySelector('#routeMapRealWrap');
+      if (rw && !rw.hidden && window.RealMap) {
+        const inst = RealMap.createRoute('routeRealMap');
+        if (inst) inst.setRoute(r);
+      }
+    }
+    renderRoute();
+    window.RouteAPI = { current: () => routeId, getRoute: () => BEST_ROUTES.find(x => x.id === routeId), setRoute: renderRoute };
+  }
+})();
+</script>
+<script type="text/plain" id="js-shuoming"></script>
+<script type="text/plain" id="inline-index">
+(() => {
+  const sw = document.querySelector('#mapModeSwitch');
+  const sc = document.querySelector('#mapSchematicWrap'), rw = document.querySelector('#mapRealWrap');
+  const tip = document.querySelector('#mapModeTip');
+  let real = null;
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const isReal = b.dataset.map === 'real';
+    sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    sc.hidden = isReal; rw.hidden = !isReal;
+    if (isReal) {
+      if (!real) real = window.RealMap && RealMap.createSites('realMap');
+      if (real && window.RoamAPI) real.focusZone(window.RoamAPI.current());
+    }
+    tip.textContent = isReal
+      ? '景区官方高清导览图 · 已标注点位与片区路线，滚轮／按钮缩放'
+      : '手绘示意，按相对方位绘制，不作导航依据';
+  });
+})();
+</script>
+<script type="text/plain" id="inline-wenhua">
+(() => {
+  const sw = document.querySelector('#heatViewSwitch');
+  const views = { culture: document.querySelector('#viewCulture'), flow: document.querySelector('#viewFlow') };
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const k = b.dataset.view;
+    sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    Object.entries(views).forEach(([key, node]) => node.hidden = key !== k);
+    try { history.replaceState(null, '', '#heat=' + k); } catch (_) {};
+  });
+  if (location.hash === '#heat=flow') sw.querySelector('[data-view="flow"]').click();
+})();
+</script>
+<script type="text/plain" id="inline-renliu">
+(() => {
+  const sw = document.querySelector('#routeMapModeSwitch');
+  const sc = document.querySelector('#routeMapSchematicWrap'), rw = document.querySelector('#routeMapRealWrap');
+  const tip = document.querySelector('#routeMapTip');
+  let real = null;
+  sw.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const isReal = b.dataset.map === 'real';
+    sw.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    sc.hidden = isReal; rw.hidden = !isReal;
+    if (isReal) {
+      if (!real) real = window.RealMap && RealMap.createRoute('routeRealMap');
+      if (real && window.RouteAPI) real.setRoute(window.RouteAPI.getRoute());
+    }
+    tip.textContent = isReal
+      ? '景区官方高清导览图 · 编号站点与路线随标签实时更新'
+      : '手绘示意，仅表示相对方位与顺序';
+  });
+})();
+</script>
+
+<script>
+(() => {
+  const TITLES = {'index':'景区漫游','wenyue':'千载文脉','wenhua':'热力一览','renliu':'最佳路线','shuoming':'项目说明'};
+  const cover = document.getElementById('cover');
+  const bar = document.getElementById('mergedBar');
+  const foot = document.getElementById('mergedFoot');
+  const stage = document.getElementById('stage');
+  const nav = bar.querySelectorAll('nav a');
+  let current = null;
+
+  const run = code => { try { (new Function(code))(); } catch (e) { console.error('[merged]', current, e); } };
+
+  function go(page, hash, scroll = true) {
+    if (!TITLES[page]) page = 'index';
+    if (window.RealMap) window.RealMap.clear();
+    window.RoamAPI = null; window.RouteAPI = null;
+    current = page;
+    stage.innerHTML = document.getElementById('tpl-' + page).textContent;
+    const h = hash || '';
+    try { history.replaceState(null, '', h ? '#' + h : '#p=' + page); } catch (_) {}
+    document.title = TITLES[page] + ' · 趵突泉';
+    cover.hidden = true; bar.hidden = false; foot.hidden = false;
+    nav.forEach(a => {
+      if (a.dataset.page === page) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    run(document.getElementById('js-' + page).textContent);
+    const inline = document.getElementById('inline-' + page);
+    if (inline) run(inline.textContent);
+    if (scroll) window.scrollTo(0, 0);
+  }
+
+  function showCover() {
+    if (window.RealMap) window.RealMap.clear();
+    current = null;
+    cover.hidden = false; bar.hidden = true; foot.hidden = true;
+    stage.innerHTML = '';
+    document.title = '趵突泉 · 天下第一泉';
+    try { history.replaceState(null, '', '#p=cover'); } catch (_) {}
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById('coverEnter').onclick = () => go('index');
+  document.getElementById('backCover').onclick = e => { e.preventDefault(); showCover(); };
+  cover.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
+  nav.forEach(a => a.onclick = e => { e.preventDefault(); go(a.dataset.page); });
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (!a || a.target === '_blank') return;
+    const href = a.getAttribute('href');
+    const m = href && href.match(/^(index|roam|wenyue|wenhua|renliu|shuoming)\.html(?:#(.*))?$/);
+    if (m) { e.preventDefault(); go(m[1], m[2] || ''); }
+  });
+
+  const h0 = (location.hash || '').replace(/^#/, '');
+  if (h0.startsWith('p=')) {
+    const p = h0.slice(2);
+    if (p === 'cover') showCover(); else go(p, '', false);
+  } else if (TITLES[h0.split('=')[0]]) {
+    go(h0.split('=')[0], h0, false);
+  } else {
+    showCover();
+  }
+})();
+</script>
+</body>
+</html>
